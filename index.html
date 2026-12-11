@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" class="locked">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex,nofollow">
-<title>STAMPY MM PLAN — 스탬피 팬케익스왑 6개월 마스터플랜 V4</title>
+<title>STAMPY MM 지휘본부 · 30분 실시간 · STAMPY MM PLAN — 스탬피 팬케익스왑 6개월 마스터플랜 V4</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -194,8 +194,74 @@ svg text{font-family:var(--mono)}
 }
 
 </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 8 8%27%3E%3Crect width=%278%27 height=%278%27 fill=%27%23050505%27/%3E%3Crect x=%272%27 y=%272%27 width=%274%27 height=%274%27 fill=%27%23ececea%27/%3E%3C/svg%3E">
+<style>
+html.locked body>*:not(#gate){display:none!important}
+html:not(.locked) #gate{display:none}
+#gate{position:fixed;inset:0;z-index:100;background:var(--paper);display:grid;place-items:center;padding:20px;font-family:var(--mono);
+ background-image:repeating-linear-gradient(0deg,rgba(5,5,5,.06) 0 1px,transparent 1px 4px)}
+.gate__card{--b:3px;width:min(420px,100%);background:var(--card);padding:30px 28px 24px;box-shadow:0 calc(var(--b)*-1) 0 0 var(--ink),0 var(--b) 0 0 var(--ink),calc(var(--b)*-1) 0 0 0 var(--ink),var(--b) 0 0 0 var(--ink),10px 10px 0 0 rgba(5,5,5,.15)}
+.gate__logo{display:flex;align-items:center;gap:10px;font-size:13px}.gate__logo svg{width:24px;height:24px}
+.gate__title{font-family:var(--mono);font-weight:500;font-size:44px;letter-spacing:.04em;margin:18px 0 4px;line-height:1}
+.gate__title .bubble__cursor{width:.5em;height:.85em;vertical-align:-.05em}
+.gate__sub{font-size:13px;color:var(--mut);margin-bottom:18px}
+.gate__lbl{display:block;font-size:12px;margin:12px 0 6px}
+.gate__in{width:100%;height:44px;padding:0 12px;font-family:var(--mono);font-size:16px;background:var(--paper);color:var(--ink);border:0;border-radius:0;box-shadow:inset 0 0 0 2px var(--ink);outline:none}
+.gate__in:focus{box-shadow:inset 0 0 0 3px var(--ink);background:#fff}
+.lbtn{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 16px;background:var(--ink);color:#ececea;border:0;border-radius:2px;font-family:var(--mono);font-size:13px;cursor:pointer;white-space:nowrap}.lbtn:hover{background:#2a2a2a}.lbtn:active{transform:translateY(1px)}
+.gate__btn{width:100%;justify-content:center;height:46px!important;margin-top:20px;font-size:14px!important}
+.gate__err{min-height:20px;margin-top:10px;font-size:13px;color:var(--red)}
+.gate__card.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.gate__foot{font-size:11.5px;color:var(--mut);border-top:1px dashed #9a9a96;padding-top:10px;margin-top:6px}
+.nav__logout{background:var(--ink);color:#dcdcda;border:0;font-family:var(--mono);font-size:calc(var(--u)*10);padding:calc(var(--u)*5) calc(var(--u)*8);border-radius:calc(var(--u)*2);cursor:pointer;line-height:1}
+@media (max-width:720px){.nav__logout{background:none;color:#ff9b9b;font-size:calc(var(--u)*14);padding:calc(var(--u)*14) 0;width:100%;text-align:left}}
+.live-dot{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:13px;font-weight:500;background:var(--red);color:#fff;padding:3px 9px;vertical-align:middle}
+.live-dot:before{content:"";width:7px;height:7px;background:#fff;animation:blink 1.06s steps(1) infinite}
+.lv-bar{display:grid;grid-template-columns:1.3fr .8fr .9fr 1.4fr;gap:16px;align-items:center}
+.lv-big{font-family:var(--mono);font-size:22px;font-weight:500;font-variant-numeric:tabular-nums}
+.lv-act .btn{height:40px}
+.grade{display:inline-block;font-family:var(--mono);font-size:20px;font-weight:500;padding:4px 14px;color:#fff;background:var(--ink)}
+.grade.g-좋음{background:var(--grn)}.grade.g-보통{background:var(--ink)}.grade.g-주의{background:var(--amb)}.grade.g-경보{background:var(--red);animation:blink 1.06s steps(1) infinite}
+.lvk{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.lvk>div{background:var(--paper);padding:10px 12px;box-shadow:inset 0 0 0 1px #b9b9b5}
+.lvk .l{font-family:var(--mono);font-size:11px;color:var(--mut)}.lvk .v{font-family:var(--mono);font-size:17px;font-weight:500;font-variant-numeric:tabular-nums}
+.spark{background:var(--paper);box-shadow:inset 0 0 0 1px #b9b9b5;padding:6px;margin:6px 0}
+.tl{list-style:none;max-height:260px;overflow:auto;font-family:var(--mono);font-size:12.5px;border-top:1px solid #c9c9c5}
+.tl li{display:grid;grid-template-columns:88px 52px 1fr;gap:8px;padding:6px 2px;border-bottom:1px solid #d7d7d3}
+.tl .gt{font-size:11px;padding:1px 6px;color:#fff;background:var(--ink);text-align:center;height:fit-content}
+.tl .g-좋음{background:var(--grn)}.tl .g-주의{background:var(--amb)}.tl .g-경보{background:var(--red)}
+.mi{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:10px 0;border-bottom:1px solid #d1d1cd}
+.mi .nm{font-weight:750}.mi .px{font-family:var(--mono);font-size:14px;text-align:right}
+.mi .ez{grid-column:1/-1;font-size:14.5px;color:#26282b}
+.imp{font-family:var(--mono);font-size:11px;padding:1px 7px;margin-left:6px;color:#fff;background:#6b6d70}
+.imp.높음{background:var(--red)}.imp.보통{background:var(--amb)}.imp.낮음{background:#6b6d70}
+.up{color:var(--grn)}.dn{color:var(--red)}
+.plan .row{display:grid;grid-template-columns:70px 1fr;gap:6px;font-size:14.5px;margin:5px 0}
+.plan .row b{font-family:var(--mono);font-weight:500;font-size:12px;color:var(--mut)}
+.dir-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.dir-h .cp{margin-left:auto;height:34px;font-size:12.5px}
+.dir{padding-left:20px;font-size:15px}.dir li{margin:8px 0}
+@media (max-width:980px){.lv-bar{grid-template-columns:1fr 1fr}.lvk{grid-template-columns:1fr 1fr}}
+
+
+</style>
 </head>
 <body>
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+ <form class="gate__card" id="gateForm" autocomplete="on">
+  <div class="gate__logo"><svg viewBox="0 0 22 22" aria-hidden="true"><path fill="#050505" d="M0 0Q5.5 4.6 7 2.6Q11-1.6 15 2.6Q16.500 4.6 22 0V22Q16.500 17.400 15 19.400Q11 23.600 7 19.400Q5.500 17.400 0 22Z"/><path fill="#ececea" d="M5.800 6.600Q6.500 10.300 10.200 11Q6.500 11.700 5.800 15.400Q5.100 11.700 1.400 11Q5.100 10.300 5.800 6.600ZM16.200 6.600Q16.900 10.300 20.600 11Q16.900 11.700 16.200 15.400Q15.500 11.700 11.800 11Q15.500 10.300 16.200 6.600Z"/></svg><span>STAMPY MM 지휘본부</span></div>
+  <h2 id="gateTitle" class="gate__title">LOGIN<span class="bubble__cursor" aria-hidden="true"></span></h2>
+  <p class="gate__sub">관계자 전용 페이지입니다. 아이디와 비밀번호를 입력하세요.</p>
+  <label class="gate__lbl" for="gId">아이디</label>
+  <input class="gate__in" id="gId" name="username" autocomplete="username" required spellcheck="false" autocapitalize="off">
+  <label class="gate__lbl" for="gPw">비밀번호</label>
+  <input class="gate__in" id="gPw" name="password" type="password" autocomplete="current-password" required inputmode="numeric">
+  <button class="lbtn gate__btn" type="submit">입장하기</button>
+  <p class="gate__err" id="gErr" role="alert"></p>
+  <p class="gate__foot">30분마다 자동 갱신되는 STAMPY · PancakeSwap MM 상황판</p>
+ </form>
+</div>
+
 <div id="readbar"></div>
 <section class="hero" id="top">
   <canvas class="hero__media" id="heroMedia" aria-hidden="true"></canvas>
@@ -203,11 +269,13 @@ svg text{font-family:var(--mono)}
     <a class="nav__logo" href="#top" aria-label="STAMPY MM Plan home"><svg viewBox="0 0 22 22" aria-hidden="true"><path fill="#050505" d="M0 0Q5.5 4.6 7 2.6Q11-1.6 15 2.6Q16.500 4.6 22 0V22Q16.500 17.400 15 19.400Q11 23.600 7 19.400Q5.500 17.400 0 22Z"/><path fill="#ececea" d="M5.800 6.600Q6.500 10.300 10.200 11Q6.500 11.700 5.800 15.400Q5.100 11.700 1.400 11Q5.100 10.300 5.800 6.600ZM16.200 6.600Q16.900 10.300 20.600 11Q16.900 11.700 16.200 15.400Q15.500 11.700 11.800 11Q15.500 10.300 16.200 6.600Z"/></svg></a>
     <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     <ul class="nav__links" id="navLinks">
+      <li><a href="#live-command">실시간</a></li>
       <li><a href="#status">현황</a></li>
       <li><a href="#s2">봇·$3,500</a></li>
       <li><a href="#s3">물통·예산</a></li>
       <li><a href="#sg">성장·방어</a></li>
       <li><a href="#plan">실행판</a></li>
+      <li><button class="nav__logout" id="logoutBtn" type="button">로그아웃</button></li>
     </ul>
   </header>
   <h1 class="hero__title"><span class="sr-only">STAMPY MM PLAN</span><svg viewBox="0 0 113 46" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 0h12v3h-12zM0 3h3v3h-3zM0 6h3v3h-3zM3 9h9v3h-9zM12 12h3v3h-3zM12 15h3v3h-3zM0 18h12v3h-12zM18 0h15v3h-15zM24 3h3v3h-3zM24 6h3v3h-3zM24 9h3v3h-3zM24 12h3v3h-3zM24 15h3v3h-3zM24 18h3v3h-3zM39 0h9v3h-9zM36 3h3v3h-3zM48 3h3v3h-3zM36 6h3v3h-3zM48 6h3v3h-3zM36 9h15v3h-15zM36 12h3v3h-3zM48 12h3v3h-3zM36 15h3v3h-3zM48 15h3v3h-3zM36 18h3v3h-3zM48 18h3v3h-3zM54 0h3v3h-3zM66 0h3v3h-3zM54 3h6v3h-6zM63 3h6v3h-6zM54 6h3v3h-3zM60 6h3v3h-3zM66 6h3v3h-3zM54 9h3v3h-3zM60 9h3v3h-3zM66 9h3v3h-3zM54 12h3v3h-3zM66 12h3v3h-3zM54 15h3v3h-3zM66 15h3v3h-3zM54 18h3v3h-3zM66 18h3v3h-3zM72 0h12v3h-12zM72 3h3v3h-3zM84 3h3v3h-3zM72 6h3v3h-3zM84 6h3v3h-3zM72 9h12v3h-12zM72 12h3v3h-3zM72 15h3v3h-3zM72 18h3v3h-3zM90 0h3v3h-3zM102 0h3v3h-3zM90 3h3v3h-3zM102 3h3v3h-3zM93 6h3v3h-3zM99 6h3v3h-3zM96 9h3v3h-3zM96 12h3v3h-3zM96 15h3v3h-3zM96 18h3v3h-3zM0 25h3v3h-3zM12 25h3v3h-3zM0 28h6v3h-6zM9 28h6v3h-6zM0 31h3v3h-3zM6 31h3v3h-3zM12 31h3v3h-3zM0 34h3v3h-3zM6 34h3v3h-3zM12 34h3v3h-3zM0 37h3v3h-3zM12 37h3v3h-3zM0 40h3v3h-3zM12 40h3v3h-3zM0 43h3v3h-3zM12 43h3v3h-3zM18 25h3v3h-3zM30 25h3v3h-3zM18 28h6v3h-6zM27 28h6v3h-6zM18 31h3v3h-3zM24 31h3v3h-3zM30 31h3v3h-3zM18 34h3v3h-3zM24 34h3v3h-3zM30 34h3v3h-3zM18 37h3v3h-3zM30 37h3v3h-3zM18 40h3v3h-3zM30 40h3v3h-3zM18 43h3v3h-3zM30 43h3v3h-3zM44 25h12v3h-12zM44 28h3v3h-3zM56 28h3v3h-3zM44 31h3v3h-3zM56 31h3v3h-3zM44 34h12v3h-12zM44 37h3v3h-3zM44 40h3v3h-3zM44 43h3v3h-3zM62 25h3v3h-3zM62 28h3v3h-3zM62 31h3v3h-3zM62 34h3v3h-3zM62 37h3v3h-3zM62 40h3v3h-3zM62 43h15v3h-15zM83 25h9v3h-9zM80 28h3v3h-3zM92 28h3v3h-3zM80 31h3v3h-3zM92 31h3v3h-3zM80 34h15v3h-15zM80 37h3v3h-3zM92 37h3v3h-3zM80 40h3v3h-3zM92 40h3v3h-3zM80 43h3v3h-3zM92 43h3v3h-3zM98 25h3v3h-3zM110 25h3v3h-3zM98 28h6v3h-6zM110 28h3v3h-3zM98 31h3v3h-3zM104 31h3v3h-3zM110 31h3v3h-3zM98 34h3v3h-3zM107 34h6v3h-6zM98 37h3v3h-3zM110 37h3v3h-3zM98 40h3v3h-3zM110 40h3v3h-3zM98 43h3v3h-3zM110 43h3v3h-3z"/></svg></h1>
@@ -225,10 +293,47 @@ svg text{font-family:var(--mono)}
   </div>
 </section>
 
-<nav class="dock" id="dock" aria-label="챕터"><a href="#status">현황</a><a href="#s2">봇</a><a href="#s3">물통</a><a href="#sg">알려지기</a><a href="#sd">방어</a><a href="#s4">목표가</a><a href="#plan">실행판</a><a href="#s6">금지선</a><a href="#top">↑</a></nav>
+<nav class="dock" id="dock" aria-label="챕터"><a href="#live-command">실시간</a><a href="#status">현황</a><a href="#s2">봇</a><a href="#s3">물통</a><a href="#sg">알려지기</a><a href="#sd">방어</a><a href="#s4">목표가</a><a href="#plan">실행판</a><a href="#s6">금지선</a><a href="#top">↑</a></nav>
 <main>
+<section id="live-command"><div class="wrap">
+ <div class="sec-h"><span class="n">00</span><h2>30분 실시간 MM 지휘본부 <span class="live-dot">LIVE</span></h2></div>
+ <div class="oneline" id="lvOneline"><span>한 줄 결론</span><b id="lvBrief">불러오는 중…</b></div>
+ <div class="lv-bar card">
+  <div><div class="gloss">최신 갱신 (호치민 UTC+7)</div><div class="lv-big" id="lvUpdated">—</div></div>
+  <div><div class="gloss">판단</div><div id="lvGrade" class="grade">—</div></div>
+  <div><div class="gloss">다음 자동 갱신까지</div><div class="lv-big" id="lvCount">--:--</div></div>
+  <div class="lv-act"><button class="lbtn" type="button" id="lvRefresh">지금 새로고침</button><div class="gloss" id="lvLiveNote">DexScreener 실시간 가격을 바로 다시 읽습니다</div></div>
+ </div>
+
+ <div class="grid g2" style="margin-top:20px">
+  <div class="card"><span class="tag">①</span><h4 style="display:inline">30분 상황판 & 업데이트 이력</h4>
+   <div class="lvk" id="lvKpis"></div>
+   <h4 style="margin-top:16px">30분 변화량</h4><div id="lvDelta" class="gloss"></div>
+   <h4 style="margin-top:16px">타임라인 로그 (최근 48회 = 24시간)</h4>
+   <div class="spark"><svg id="lvSpark" viewBox="0 0 520 90" width="100%" preserveAspectRatio="none" aria-label="최근 가격 흐름"></svg></div>
+   <ol class="tl" id="lvTimeline"></ol>
+  </div>
+  <div class="card"><span class="tag">②</span><h4 style="display:inline">STAMPY 영향 코인·거래소·지갑 동향</h4>
+   <p class="gloss" style="margin-top:6px">STAMPY에 직접 영향 있는 것만 골랐습니다. 태그 = 영향도.</p>
+   <div id="lvMarket"></div>
+   <h4 style="margin-top:14px">지갑 동향 (30분 전과 비교)</h4>
+   <div id="lvWallets"></div>
+  </div>
+ </div>
+
+ <h3>③ MM팀장 대안 제시 — 지금 상태 기준</h3>
+ <div class="grid g3" id="lvPlans"></div>
+
+ <h3>④ 스탬피·패밀리월렛 개발자 & 운영자 전달 지시판</h3>
+ <div class="grid g2">
+  <div class="card"><div class="dir-h"><span class="tag">DEV</span><h4 style="display:inline">개발팀 (컨트랙트·지갑·백엔드)</h4><button class="lbtn cp" type="button" data-cp="dev">지시문 복사</button></div><p class="gloss" id="lvDevPhase"></p><ol class="dir" id="lvDev"></ol></div>
+  <div class="card"><div class="dir-h"><span class="tag">OPS</span><h4 style="display:inline">운영팀 (커뮤니티·마케팅·재무)</h4><button class="lbtn cp" type="button" data-cp="ops">지시문 복사</button></div><p class="gloss" id="lvOpsPhase"></p><ol class="dir" id="lvOps"></ol></div>
+ </div>
+ <p class="gloss" id="lvDisc" style="margin-top:14px"></p>
+</div></section>
+
 <section id="status"><div class="wrap">
- <div class="sec-h rv"><span class="n">00</span><h2>5초 임원 브리핑 · 실시간 온체인 현황</h2></div>
+ <div class="sec-h rv"><span class="n">★</span><h2>5초 임원 브리핑 · 실시간 온체인 현황</h2></div>
  <div class="oneline rv"><span>한 줄 결론</span><b>봇은 늘리지 않고 역할을 바꾸고, 물통은 $14만 두 번에 가격 근처로, 월요일엔 봇 점검·감시·자물쇠부터.</b></div>
  <p class="rv"><span class="eyebrow"><span class="dot"></span> 실측 기준 2026-12-11 13:15 (UTC+7 호치민) · BSC 블록 #138,672,623</span>
  </p>
@@ -1069,6 +1174,97 @@ function nx(){mi=(mi+1)%msgs.length;bt.innerHTML=msgs[mi];}
 bb.addEventListener('click',nx);bb.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();nx();}});
 /* dock + readbar */
 var dock=document.getElementById('dock');window.addEventListener('scroll',function(){if(dock)dock.classList.toggle('on',window.scrollY>window.innerHeight*0.7);},{passive:true});
+})();
+
+</script>
+<script>
+(function(){'use strict';
+var H='69472a6b30c199d13f21080fe2a9384c1258cabd81d19c1f1c2a41ee0e16d47e',K='stampy_mm_auth_v1';
+function sha256js(ascii){/* compact pure-JS SHA-256 for non-secure (http/file) contexts */
+ function rr(v,a){return (v>>>a)|(v<<(32-a));}
+ var mp=Math.pow,maxW=mp(2,32),res='',words=[],bl=ascii.length*8,hash=[],k=[],pc=0,cand={};
+ for(var c=2;pc<64;c++){if(!cand[c]){for(var i=0;i<313;i+=c)cand[i]=c;hash[pc]=(mp(c,.5)*maxW)|0;k[pc++]=(mp(c,1/3)*maxW)|0;}}
+ hash=hash.slice(0,8);ascii+='\x80';while(ascii.length%64-56)ascii+='\x00';
+ for(i=0;i<ascii.length;i++){var j=ascii.charCodeAt(i);words[i>>2]|=j<<((3-i)%4)*8;}
+ words[words.length]=((bl/maxW)|0);words[words.length]=(bl);
+ for(j=0;j<words.length;){var w=words.slice(j,j+=16),oh=hash;hash=hash.slice(0,8);
+  for(i=0;i<64;i++){var w15=w[i-15],w2=w[i-2],a=hash[0],e=hash[4];
+   var t1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]+(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+   var t2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+   hash=[(t1+t2)|0].concat(hash);hash[4]=(hash[4]+t1)|0;}
+  for(i=0;i<8;i++)hash[i]=(hash[i]+oh[i])|0;}
+ for(i=0;i<8;i++)for(j=3;j+1;j--){var b=(hash[i]>>(j*8))&255;res+=((b<16)?0:'')+b.toString(16);}
+ return res;}
+function utf8(s){return unescape(encodeURIComponent(s));}
+function digest(s){if(window.crypto&&crypto.subtle&&window.isSecureContext){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)).then(function(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return ('0'+x.toString(16)).slice(-2);}).join('');});}
+ return Promise.resolve(sha256js(utf8(s)));}
+window.__sha256js=sha256js;
+function unlock(){document.documentElement.classList.remove('locked');setTimeout(function(){window.dispatchEvent(new Event('resize'));window.dispatchEvent(new Event('scroll'));if(window.__liveStart)window.__liveStart();},30);}
+var ok=false;try{ok=sessionStorage.getItem(K)===H;}catch(e){}
+if(ok){unlock();}
+var f=document.getElementById('gateForm');
+f.addEventListener('submit',function(e){e.preventDefault();var id=document.getElementById('gId').value.trim(),pw=document.getElementById('gPw').value;
+ digest(id+':'+pw).then(function(h){if(h===H){try{sessionStorage.setItem(K,H);}catch(err){}document.getElementById('gErr').textContent='';unlock();}
+  else{document.getElementById('gErr').textContent='아이디 또는 비밀번호가 맞지 않습니다.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');document.getElementById('gPw').value='';}});});
+var lo=document.getElementById('logoutBtn');if(lo)lo.addEventListener('click',function(){try{sessionStorage.removeItem(K);}catch(e){}document.documentElement.classList.add('locked');window.scrollTo(0,0);document.getElementById('gId').focus();});
+if(!ok)setTimeout(function(){var i=document.getElementById('gId');if(i)i.focus();},50);
+})();
+
+</script>
+<script>
+(function(){'use strict';
+var feed=null,started=false,timer=null;
+function $(i){return document.getElementById(i);}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function n(v,d){return v==null||isNaN(v)?'—':Number(v).toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});}
+function sg(v,d){if(v==null||isNaN(v))return '—';return (v>0?'+':'')+Number(v).toFixed(d==null?2:d)+'%';}
+function cls(v){return v>0?'up':(v<0?'dn':'');}
+function short(a){return a.slice(0,6)+'…'+a.slice(-4);}
+function render(f,livePx){
+ var s=f.status,sn=f.snapshot,d=sn.dex||{},px=livePx&&livePx.price?livePx.price:sn.price;
+ $('lvBrief').textContent=s.brief+' ('+s.reasons.join(' · ')+')';
+ $('lvUpdated').textContent=f.updated_at.slice(5,16).replace('-','/');
+ var g=$('lvGrade');g.textContent=s.grade;g.className='grade g-'+s.grade;
+ var k=[['가격 (온체인)','$'+Number(px).toFixed(7)],['24h 등락',sg(livePx?livePx.chg24:d.chg_h24)],['풀 USDT','$'+n(sn.pool_usdt)],
+  ['24h 거래량','$'+n(livePx?livePx.vol24:d.vol_h24)],['24h 매수/매도',n(livePx?livePx.b:d.buys_h24)+' / '+n(livePx?livePx.s:d.sells_h24)],['$1만 매도 충격',sg(s.depth.sell10k_now,1)],
+  ['6h 거래량','$'+n(d.vol_h6)],['풀 STAMPY',n(sn.pool_stampy/1e6,2)+'M'],['BSC 블록','#'+n(sn.block)]];
+ $('lvKpis').innerHTML=k.map(function(x){return '<div><div class="l">'+x[0]+'</div><div class="v">'+x[1]+'</div></div>';}).join('');
+ var dl=s.delta_30m;$('lvDelta').innerHTML='가격 <b class="'+cls(dl.price_pct)+'">'+(dl.price_pct==null?'첫 기록(비교 대상 없음)':sg(dl.price_pct))+'</b> · 풀 USDT <b class="'+cls(dl.pool_usdt)+'">'+(dl.pool_usdt==null?'—':(dl.pool_usdt>=0?'+$':'−$')+n(Math.abs(dl.pool_usdt)))+'</b> · 고래 매도 추정 <b>$'+n(dl.whale_sell_usd)+'</b>'+(livePx?' · <span class="c-em">브라우저 실시간 가격 반영됨 ('+livePx.at+')</span>':'');
+ var h=f.history||[];
+ $('lvTimeline').innerHTML=h.slice().reverse().map(function(x){return '<li><span>'+esc(x.t.slice(5))+'</span><span class="gt g-'+esc(x.grade)+'">'+esc(x.grade)+'</span><span>$'+Number(x.price).toFixed(7)+' · 풀 $'+n(x.pool_usdt)+' · 24h $'+n(x.vol24)+' · BNB '+sg(x.bnb24,1)+'</span></li>';}).join('')||'<li>기록 없음</li>';
+ var sv=$('lvSpark');while(sv.firstChild)sv.removeChild(sv.firstChild);
+ if(h.length>1){var ps=h.map(function(x){return x.price;}),mn=Math.min.apply(0,ps),mx=Math.max.apply(0,ps);if(mx-mn<1e-9){mx=mn*1.01;mn=mn*0.99;}
+  var dd=ps.map(function(p,i){return (i?'L':'M')+(i/(ps.length-1)*510+5).toFixed(1)+' '+(82-(p-mn)/(mx-mn)*72).toFixed(1);}).join('');
+  sv.innerHTML='<path d="'+dd+'" fill="none" stroke="#050505" stroke-width="2"/>';}
+ else{sv.innerHTML='<text x="10" y="50" font-size="12" fill="#55575b">30분마다 점이 하나씩 쌓입니다 (현재 '+h.length+'회)</text>';}
+ $('lvMarket').innerHTML=(f.market_impact||[]).map(function(m){return '<div class="mi"><span class="nm">'+esc(m.name)+'<span class="imp '+esc(m.impact)+'">영향 '+esc(m.impact)+'</span></span><span class="px">$'+n(m.price,m.price<10?3:0)+' <b class="'+cls(m.chg24)+'">'+sg(m.chg24)+'</b></span><span class="ez">'+esc(m.easy)+'</span></div>';}).join('');
+ var ws=(f.wallet_watch||[]).filter(function(w){return w.kind!=='top6'||w.impact==='높음';});
+ var top=(f.wallet_watch||[]).filter(function(w){return w.kind==='top6';});
+ var moved=top.filter(function(w){return w.impact==='높음';}).length;
+ var html=ws.map(function(w){return '<div class="mi"><span class="nm">'+esc(w.label)+'<span class="imp '+esc(w.impact)+'">영향 '+esc(w.impact)+'</span></span><span class="px">'+n(w.stampy)+' STAMPY · $'+n(w.usdt)+'</span><span class="ez"><span class="mono">'+short(w.address)+'</span> · 30분 변화 '+(w.d_stampy>=0?'+':'')+n(w.d_stampy)+'개 · '+esc(w.easy)+'</span></div>';}).join('');
+ html+='<div class="mi"><span class="nm">상위 6지갑 (공급 99.5%)<span class="imp '+(moved?'높음':'낮음')+'">영향 '+(moved?'높음':'낮음')+'</span></span><span class="px">'+n(top.reduce(function(a,w){return a+w.stampy;},0)/1e8,2)+'억 개</span><span class="ez">'+(moved?'큰 지갑 '+moved+'개가 30분 안에 움직였습니다. 즉시 행선지를 확인합니다.':'30분 동안 6개 지갑 모두 움직임 없음. 판매 잠금(베스팅)으로 옮기면 외부 신뢰가 크게 오릅니다.')+'</span></div>';
+ $('lvWallets').innerHTML=html;
+ $('lvPlans').innerHTML=(f.plans||[]).map(function(p,i){return '<div class="card plan '+(i===0?'grn':i===1?'':'amb')+'"><span class="tag">'+'ABC'[i]+'</span><h4 style="display:inline">'+esc(p.title)+'</h4><div class="row"><b>무엇을</b><span>'+esc(p.what)+'</span></div><div class="row"><b>얼마</b><span>'+esc(p.how_much)+'</span></div><div class="row"><b>언제까지</b><span>'+esc(p.by)+'</span></div><div class="row"><b>효과</b><span>'+esc(p.effect)+'</span></div>'+(p.note?'<p class="gloss">'+esc(p.note)+'</p>':'')+'</div>';}).join('');
+ $('lvDevPhase').textContent='단계: '+f.dev_directives.phase;$('lvOpsPhase').textContent='단계: '+f.ops_directives.phase;
+ $('lvDev').innerHTML=f.dev_directives.items.map(function(t){return '<li>'+esc(t)+'</li>';}).join('');
+ $('lvOps').innerHTML=f.ops_directives.items.map(function(t){return '<li>'+esc(t)+'</li>';}).join('');
+ $('lvDisc').textContent=f.disclaimer+(f.errors&&f.errors.length?' · 수집 경고: '+f.errors.join(' / '):'');
+}
+function load(){return fetch('data/live-feed.json?t='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();}).then(function(f){feed=f;render(f,null);return f;})
+ .catch(function(e){$('lvBrief').textContent='라이브 피드를 불러오지 못했습니다 ('+e.message+'). 잠시 후 다시 시도합니다.';});}
+function livePrice(){return fetch('https://api.dexscreener.com/latest/dex/pairs/bsc/0x288Dc52188e9aFe9A6842D98d1646F3d262ca323',{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){var p=(d.pairs||[d.pair])[0];
+ var t=new Date(),hh=new Date(t.getTime()+(t.getTimezoneOffset()+420)*60000);
+ return {price:parseFloat(p.priceUsd),chg24:p.priceChange&&p.priceChange.h24,vol24:p.volume&&p.volume.h24,b:p.txns.h24.buys,s:p.txns.h24.sells,at:('0'+hh.getHours()).slice(-2)+':'+('0'+hh.getMinutes()).slice(-2)+' UTC+7'};});}
+function tick(){var now=Date.now(),nx=Math.ceil((now-120000)/1800000)*1800000+120000;if(nx<=now)nx+=1800000;var r=Math.max(0,nx-now),m=Math.floor(r/60000),s=Math.floor(r%60000/1000);
+ $('lvCount').textContent=('0'+m).slice(-2)+':'+('0'+s).slice(-2);if(r<1000)load();}
+function start(){if(started)return;started=true;load();tick();timer=setInterval(tick,1000);
+ $('lvRefresh').addEventListener('click',function(){var b=this;b.textContent='읽는 중…';load().then(function(){return livePrice();}).then(function(lp){if(feed)render(feed,lp);b.textContent='지금 새로고침';}).catch(function(){b.textContent='지금 새로고침';$('lvLiveNote').textContent='실시간 가격 읽기 실패 · 30분 피드 값 표시 중';});});
+ Array.prototype.forEach.call(document.querySelectorAll('.cp'),function(b){b.addEventListener('click',function(){if(!feed)return;var t=b.getAttribute('data-cp')==='dev'?feed.dev_directives.copy_text:feed.ops_directives.copy_text;
+  function done(){b.textContent='복사됨 ✓';setTimeout(function(){b.textContent='지시문 복사';},1600);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fallback);}else fallback();
+  function fallback(){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}});});}
+window.__liveStart=start;
+if(!document.documentElement.classList.contains('locked'))start();
 })();
 
 </script>
