@@ -1,0 +1,37 @@
+name: STAMPY 30m MM live feed
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mm-feed
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Update live feed
+        run: python3 scripts/update_feed.py
+      - name: Commit and push if changed
+        run: |
+          if [ -n "$(git status --porcelain data/live-feed.json)" ]; then
+            git config user.name "STAMPY MM Bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/live-feed.json
+            git commit -m "chore: 30m MM live feed update"
+            git pull --rebase --autostash || true
+            git push
+          else
+            echo "no change"
+          fi
