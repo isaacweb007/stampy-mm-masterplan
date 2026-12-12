@@ -5,9 +5,9 @@
   "vi",
   "en"
  ],
- "updated_at": "2026-12-12 07:14:17",
+ "updated_at": "2026-12-12 07:19:24",
  "timezone": "Asia/Saigon (UTC+7)",
- "updated_at_iso": "2026-12-12T07:14:17+07:00",
+ "updated_at_iso": "2026-12-12T07:19:24+07:00",
  "next_update_hint_min": 30,
  "pair": "0x288Dc52188e9aFe9A6842D98d1646F3d262ca323",
  "token": "0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471",
@@ -16,7 +16,7 @@
  "sources": {
   "dex": "dexscreener",
   "chain": "bsc-rpc",
-  "market": "https://api.binance.com",
+  "market": "https://data-api.binance.vision",
   "holders": "goplus"
  },
  "errors": [],
@@ -27,7 +27,7 @@
   "pool_stampy": 44668771.44305045,
   "liquidity_L": 2236089.022025465,
   "tick": 59887,
-  "block": 138816394,
+  "block": 138817079,
   "dex": {
    "price": 0.002507,
    "chg_m5": null,
@@ -46,19 +46,19 @@
   },
   "market": {
    "BNB": {
-    "price": 446.2,
-    "chg24": 1.154,
-    "vol24_usd": 57813431.22239
+    "price": 447.12,
+    "chg24": 1.323,
+    "vol24_usd": 57856451.27972
    },
    "BTC": {
-    "price": 47089.01,
-    "chg24": 0.295,
-    "vol24_usd": 1299731162.999054
+    "price": 47211.32,
+    "chg24": 0.614,
+    "vol24_usd": 1297806641.374514
    },
    "CAKE": {
-    "price": 1.352,
+    "price": 1.354,
     "chg24": 0.148,
-    "vol24_usd": 1127844.31345
+    "vol24_usd": 1116539.84845
    }
   },
   "holders": {
@@ -204,11 +204,11 @@
   }
  ],
  "delta_30m": {
-  "price_pct": -0.0012249287970167444,
-  "pool_usdt": -0.6858109898603288,
-  "pool_usdt_pct": -0.0006121798428108071,
-  "whale_sell_usd": 0.2507615951520452,
-  "whale_max_tokens": 100.0000000000291
+  "price_pct": 0.0,
+  "pool_usdt": 0.0,
+  "pool_usdt_pct": 0.0,
+  "whale_sell_usd": 0,
+  "whale_max_tokens": 0.0
  },
  "depth_matrix": [
   {
@@ -470,13 +470,13 @@
     "vi": "BNB (đồng nền của BSC)",
     "en": "BNB (BSC base asset)"
    },
-   "price": 446.2,
-   "chg24": 1.154,
+   "price": 447.12,
+   "chg24": 1.323,
    "impact": "medium",
    "summary": {
-    "ko": "BNB 24시간 +1.2% — STAMPY에 주는 외부 바람은 약합니다.",
-    "vi": "BNB 24h +1.2% — tác động bên ngoài lên STAMPY là nhỏ.",
-    "en": "BNB 24h +1.2% — little external pressure on STAMPY."
+    "ko": "BNB 24시간 +1.3% — STAMPY에 주는 외부 바람은 약합니다.",
+    "vi": "BNB 24h +1.3% — tác động bên ngoài lên STAMPY là nhỏ.",
+    "en": "BNB 24h +1.3% — little external pressure on STAMPY."
    },
    "action": {
     "ko": "계획된 일정(잠금·감시·공지)대로 진행합니다.",
@@ -491,13 +491,13 @@
     "vi": "BTC (tâm lý toàn thị trường)",
     "en": "BTC (overall market mood)"
    },
-   "price": 47089.01,
-   "chg24": 0.295,
+   "price": 47211.32,
+   "chg24": 0.614,
    "impact": "low",
    "summary": {
-    "ko": "BTC 24시간 +0.3% — 시장 날씨는 무난합니다.",
-    "vi": "BTC 24h +0.3% — thời tiết thị trường ổn định.",
-    "en": "BTC 24h +0.3% — market weather is calm."
+    "ko": "BTC 24시간 +0.6% — 시장 날씨는 무난합니다.",
+    "vi": "BTC 24h +0.6% — thời tiết thị trường ổn định.",
+    "en": "BTC 24h +0.6% — market weather is calm."
    },
    "action": {
     "ko": "STAMPY 자체 일정이 더 중요합니다. 변경 없음.",
@@ -512,7 +512,7 @@
     "vi": "CAKE (độ sôi động của PancakeSwap)",
     "en": "CAKE (PancakeSwap activity)"
    },
-   "price": 1.352,
+   "price": 1.354,
    "chg24": 0.148,
    "impact": "low",
    "summary": {
@@ -540,7 +540,7 @@
    "stampy": 118246.77593235005,
    "usdt": 296.92526726746985,
    "d_stampy": 0.0,
-   "d_usdt": 2.0000000006348273e-05,
+   "d_usdt": 0.0,
    "d_usd": 0.0,
    "impact": "low",
    "note": {
@@ -560,9 +560,9 @@
    "kind": "whale",
    "stampy": 201055.8746497137,
    "usdt": 0.24941092250807387,
-   "d_stampy": -100.0000000000291,
-   "d_usdt": 0.24938484250807386,
-   "d_usd": -0.2507615951520452,
+   "d_stampy": 0.0,
+   "d_usdt": 0.0,
+   "d_usd": 0.0,
    "impact": "low",
    "note": {
     "ko": "30분간 큰 움직임 없음. 계속 감시.",
@@ -1101,14 +1101,14 @@
   }
  ],
  "dev_copy_text": {
-  "ko": "[STAMPY MM팀장 → 개발팀 (컨트랙트·지갑·백엔드)] 12/12 07:14 (UTC+7)\n현재 판단: 그린 · 정상 — 이번 주 실행표(잠금·감시·공지·3단 밴드)대로 진행합니다.\n단계: 1단계 · 잠금·감시 준비 (12/14~12/15)\n\n1) [P0] DEV-101 · 기존 $3,500 봇을 '감시 전용'으로 전환 — 자전(왕복) 주문 0건\n   담당: 백엔드·봇팀 | 도구/컨트랙트: Bot server config · BscScan | 기한: 2026-12-14 09:00\n   완료 기준(DoD): 봇 지갑 24시간 스왑 0건 · 봇 지갑 주소가 감시 목록에 등록됨\n2) [P0] DEV-102 · 고래 감시봇 가동: 풀 0x288D… Swap/Mint/Burn + STAMPY Transfer 구독, $1,000↑ 매도·30분 −5%·LP 변동·상위 6지갑 이동 알림\n   담당: 백엔드·봇팀 | 도구/컨트랙트: BSC RPC eth_getLogs/WSS · Telegram Bot API | 기한: 2026-12-14 12:00\n   완료 기준(DoD): 테스트 알림 5종 수신 · 블록 확정 후 p95 30초 이내 도착 · 알림 JSON 스펙 준수\n3) [P0] DEV-103 · Gnosis Safe 3/5 멀티시그 생성 (대표님·톤코퍼레이션·원컴퍼니재단 2명·외부 1명)\n   담당: 대표님 (서명) | 도구/컨트랙트: Safe{Wallet} app.safe.global (BSC) | 기한: 2026-12-14 18:00\n   완료 기준(DoD): Safe 주소 공유 · 5명 서명자 확인 · 0 BNB 테스트 트랜잭션 3/5 서명 실행\n4) [P0] DEV-104 · LP NFT #7817341을 UNCX V3 락커에 2년 잠금 (만료 2028-12-15, 0.25 BNB)\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: UNCX V3 Locker 0xfe88DAB083964C56429baa01F37eC2265AbF1557 | 기한: 2026-12-15 11:00\n   완료 기준(DoD): 잠금 tx 링크 공개 · GoPlus lp_holders.is_locked = 1 · 수수료 수령 권한은 Safe로\n5) [P1] DEV-105 · A단계 3단 밴드 배치: USDT $2,800 + STAMPY 66.8만 개 → Band1 $0.0021–0.0028 / Band2 $0.0016–0.0021 / Band3 $0.0028–0.0050\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: PancakeSwap V3 NonfungiblePositionManager 0x46A15B0b27311cedF172AB29E4f4766fbE7F4364 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | 기한: 2026-12-15 15:00\n   완료 기준(DoD): 포지션 NFT 3개 Safe 소유 · tick이 tickSpacing 50 배수 · 체결 미끄러짐 ≤ 1%\n6) [P1] DEV-106 · 재무·봇 서명 지갑의 RPC를 전부 MEV 차단 통로로 변경, 미끄러짐 상한 1%(최대 2%)\n   담당: 백엔드·봇팀 | 도구/컨트랙트: MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | 기한: 2026-12-15 18:00\n   완료 기준(DoD): eth_call to 0x…48 → 0x30 응답(48Club) 또는 PancakeSwap MEV Guard 활성 확인 · 설정 스크린샷 공유\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
-  "vi": "[Trưởng nhóm MM STAMPY → Team Dev (hợp đồng · ví · backend)] 12/12 07:14 (UTC+7)\nĐánh giá hiện tại: XANH · Bình thường — Chạy đúng lịch tuần này (khóa · giám sát · thông báo · 3 band).\nGiai đoạn: Giai đoạn 1 · Khóa LP & giám sát (14–15/12)\n\n1) [P0] DEV-101 · Chuyển bot $3,500 hiện tại sang chế độ 'chỉ giám sát' — 0 lệnh mua-bán vòng (wash)\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: Bot server config · BscScan | Hạn: 2026-12-14 09:00\n   Tiêu chí hoàn thành (DoD): Ví bot 0 swap trong 24h · địa chỉ ví bot đã có trong danh sách giám sát\n2) [P0] DEV-102 · Chạy bot giám sát cá voi: subscribe Swap/Mint/Burn của pool 0x288D… + Transfer STAMPY; cảnh báo bán ≥$1,000, −5%/30 phút, biến động LP, ví top 6 di chuyển\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: BSC RPC eth_getLogs/WSS · Telegram Bot API | Hạn: 2026-12-14 12:00\n   Tiêu chí hoàn thành (DoD): Nhận đủ 5 loại cảnh báo test · p95 < 30 giây sau khi block xác nhận · đúng spec JSON\n3) [P0] DEV-103 · Tạo multisig Gnosis Safe 3/5 (CEO · Ton Corporation · 2 người One Company Foundation · 1 bên ngoài)\n   Phụ trách: CEO (ký duyệt) | Công cụ/Hợp đồng: Safe{Wallet} app.safe.global (BSC) | Hạn: 2026-12-14 18:00\n   Tiêu chí hoàn thành (DoD): Chia sẻ địa chỉ Safe · xác minh 5 người ký · chạy giao dịch test 0 BNB với 3/5 chữ ký\n4) [P0] DEV-104 · Khóa LP NFT #7817341 vào UNCX V3 Locker 2 năm (hết hạn 15/12/2028, phí 0.25 BNB)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: UNCX V3 Locker 0xfe88DAB083964C56429baa01F37eC2265AbF1557 | Hạn: 2026-12-15 11:00\n   Tiêu chí hoàn thành (DoD): Công khai link tx khóa · GoPlus lp_holders.is_locked = 1 · quyền nhận phí chuyển về Safe\n5) [P1] DEV-105 · Triển khai 3 band giai đoạn A: $2,800 USDT + 668k STAMPY → Band1 $0.0021–0.0028 / Band2 $0.0016–0.0021 / Band3 $0.0028–0.0050\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: PancakeSwap V3 NonfungiblePositionManager 0x46A15B0b27311cedF172AB29E4f4766fbE7F4364 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Hạn: 2026-12-15 15:00\n   Tiêu chí hoàn thành (DoD): 3 NFT vị thế thuộc Safe · tick là bội số của tickSpacing 50 · trượt giá khi khớp ≤ 1%\n6) [P1] DEV-106 · Đổi RPC của mọi ví ký (treasury/bot) sang kênh chống MEV, giới hạn trượt giá 1% (tối đa 2%)\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Hạn: 2026-12-15 18:00\n   Tiêu chí hoàn thành (DoD): eth_call tới 0x…48 trả về 0x30 (48Club) hoặc xác nhận PancakeSwap MEV Guard đã bật · gửi ảnh cấu hình\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
-  "en": "[STAMPY MM lead → Dev team (contracts · wallet · backend)] 12/12 07:14 (UTC+7)\nCurrent status: GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band).\nPhase: Phase 1 · Lock & watch (Dec 14–15)\n\n1) [P0] DEV-101 · Switch the existing $3,500 bot to watch-only — zero round-trip (wash) orders\n   Owner: Backend & bot team | Tool/contract: Bot server config · BscScan | Due: 2026-12-14 09:00\n   Definition of done: 0 swaps from bot wallets for 24h · bot addresses registered in the watch list\n2) [P0] DEV-102 · Launch whale watcher: subscribe pool 0x288D… Swap/Mint/Burn + STAMPY Transfer; alert on ≥$1,000 sells, −5%/30 min, LP changes, top-6 moves\n   Owner: Backend & bot team | Tool/contract: BSC RPC eth_getLogs/WSS · Telegram Bot API | Due: 2026-12-14 12:00\n   Definition of done: 5 test alert types received · p95 < 30 s after block · payload matches JSON spec\n3) [P0] DEV-103 · Create Gnosis Safe 3/5 multisig (CEO · Ton Corporation · 2 × One Company Foundation · 1 external)\n   Owner: CEO (signer) | Tool/contract: Safe{Wallet} app.safe.global (BSC) | Due: 2026-12-14 18:00\n   Definition of done: Safe address shared · 5 signers verified · 0-BNB test tx executed with 3/5 signatures\n4) [P0] DEV-104 · Lock LP NFT #7817341 in the UNCX V3 locker for 2 years (unlock 2028-12-15, 0.25 BNB)\n   Owner: Smart-contract team | Tool/contract: UNCX V3 Locker 0xfe88DAB083964C56429baa01F37eC2265AbF1557 | Due: 2026-12-15 11:00\n   Definition of done: Lock tx link published · GoPlus lp_holders.is_locked = 1 · fee-collect rights point to the Safe\n5) [P1] DEV-105 · Deploy Stage A 3-band: $2,800 USDT + 668k STAMPY → Band1 $0.0021–0.0028 / Band2 $0.0016–0.0021 / Band3 $0.0028–0.0050\n   Owner: Smart-contract team | Tool/contract: PancakeSwap V3 NonfungiblePositionManager 0x46A15B0b27311cedF172AB29E4f4766fbE7F4364 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Due: 2026-12-15 15:00\n   Definition of done: 3 position NFTs owned by the Safe · ticks are multiples of tickSpacing 50 · execution slippage ≤ 1%\n6) [P1] DEV-106 · Point every treasury/bot signer to an MEV-protected RPC; slippage cap 1% (hard max 2%)\n   Owner: Backend & bot team | Tool/contract: MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Due: 2026-12-15 18:00\n   Definition of done: eth_call to 0x…48 returns 0x30 (48Club) or PancakeSwap MEV Guard confirmed · config screenshot shared\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
+  "ko": "[STAMPY MM팀장 → 개발팀 (컨트랙트·지갑·백엔드)] 12/12 07:19 (UTC+7)\n현재 판단: 그린 · 정상 — 이번 주 실행표(잠금·감시·공지·3단 밴드)대로 진행합니다.\n단계: 1단계 · 잠금·감시 준비 (12/14~12/15)\n\n1) [P0] DEV-101 · 기존 $3,500 봇을 '감시 전용'으로 전환 — 자전(왕복) 주문 0건\n   담당: 백엔드·봇팀 | 도구/컨트랙트: Bot server config · BscScan | 기한: 2026-12-14 09:00\n   완료 기준(DoD): 봇 지갑 24시간 스왑 0건 · 봇 지갑 주소가 감시 목록에 등록됨\n2) [P0] DEV-102 · 고래 감시봇 가동: 풀 0x288D… Swap/Mint/Burn + STAMPY Transfer 구독, $1,000↑ 매도·30분 −5%·LP 변동·상위 6지갑 이동 알림\n   담당: 백엔드·봇팀 | 도구/컨트랙트: BSC RPC eth_getLogs/WSS · Telegram Bot API | 기한: 2026-12-14 12:00\n   완료 기준(DoD): 테스트 알림 5종 수신 · 블록 확정 후 p95 30초 이내 도착 · 알림 JSON 스펙 준수\n3) [P0] DEV-103 · Gnosis Safe 3/5 멀티시그 생성 (대표님·톤코퍼레이션·원컴퍼니재단 2명·외부 1명)\n   담당: 대표님 (서명) | 도구/컨트랙트: Safe{Wallet} app.safe.global (BSC) | 기한: 2026-12-14 18:00\n   완료 기준(DoD): Safe 주소 공유 · 5명 서명자 확인 · 0 BNB 테스트 트랜잭션 3/5 서명 실행\n4) [P0] DEV-104 · LP NFT #7817341을 UNCX V3 락커에 2년 잠금 (만료 2028-12-15, 0.25 BNB)\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: UNCX V3 Locker 0xfe88DAB083964C56429baa01F37eC2265AbF1557 | 기한: 2026-12-15 11:00\n   완료 기준(DoD): 잠금 tx 링크 공개 · GoPlus lp_holders.is_locked = 1 · 수수료 수령 권한은 Safe로\n5) [P1] DEV-105 · A단계 3단 밴드 배치: USDT $2,800 + STAMPY 66.8만 개 → Band1 $0.0021–0.0028 / Band2 $0.0016–0.0021 / Band3 $0.0028–0.0050\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: PancakeSwap V3 NonfungiblePositionManager 0x46A15B0b27311cedF172AB29E4f4766fbE7F4364 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | 기한: 2026-12-15 15:00\n   완료 기준(DoD): 포지션 NFT 3개 Safe 소유 · tick이 tickSpacing 50 배수 · 체결 미끄러짐 ≤ 1%\n6) [P1] DEV-106 · 재무·봇 서명 지갑의 RPC를 전부 MEV 차단 통로로 변경, 미끄러짐 상한 1%(최대 2%)\n   담당: 백엔드·봇팀 | 도구/컨트랙트: MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | 기한: 2026-12-15 18:00\n   완료 기준(DoD): eth_call to 0x…48 → 0x30 응답(48Club) 또는 PancakeSwap MEV Guard 활성 확인 · 설정 스크린샷 공유\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
+  "vi": "[Trưởng nhóm MM STAMPY → Team Dev (hợp đồng · ví · backend)] 12/12 07:19 (UTC+7)\nĐánh giá hiện tại: XANH · Bình thường — Chạy đúng lịch tuần này (khóa · giám sát · thông báo · 3 band).\nGiai đoạn: Giai đoạn 1 · Khóa LP & giám sát (14–15/12)\n\n1) [P0] DEV-101 · Chuyển bot $3,500 hiện tại sang chế độ 'chỉ giám sát' — 0 lệnh mua-bán vòng (wash)\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: Bot server config · BscScan | Hạn: 2026-12-14 09:00\n   Tiêu chí hoàn thành (DoD): Ví bot 0 swap trong 24h · địa chỉ ví bot đã có trong danh sách giám sát\n2) [P0] DEV-102 · Chạy bot giám sát cá voi: subscribe Swap/Mint/Burn của pool 0x288D… + Transfer STAMPY; cảnh báo bán ≥$1,000, −5%/30 phút, biến động LP, ví top 6 di chuyển\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: BSC RPC eth_getLogs/WSS · Telegram Bot API | Hạn: 2026-12-14 12:00\n   Tiêu chí hoàn thành (DoD): Nhận đủ 5 loại cảnh báo test · p95 < 30 giây sau khi block xác nhận · đúng spec JSON\n3) [P0] DEV-103 · Tạo multisig Gnosis Safe 3/5 (CEO · Ton Corporation · 2 người One Company Foundation · 1 bên ngoài)\n   Phụ trách: CEO (ký duyệt) | Công cụ/Hợp đồng: Safe{Wallet} app.safe.global (BSC) | Hạn: 2026-12-14 18:00\n   Tiêu chí hoàn thành (DoD): Chia sẻ địa chỉ Safe · xác minh 5 người ký · chạy giao dịch test 0 BNB với 3/5 chữ ký\n4) [P0] DEV-104 · Khóa LP NFT #7817341 vào UNCX V3 Locker 2 năm (hết hạn 15/12/2028, phí 0.25 BNB)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: UNCX V3 Locker 0xfe88DAB083964C56429baa01F37eC2265AbF1557 | Hạn: 2026-12-15 11:00\n   Tiêu chí hoàn thành (DoD): Công khai link tx khóa · GoPlus lp_holders.is_locked = 1 · quyền nhận phí chuyển về Safe\n5) [P1] DEV-105 · Triển khai 3 band giai đoạn A: $2,800 USDT + 668k STAMPY → Band1 $0.0021–0.0028 / Band2 $0.0016–0.0021 / Band3 $0.0028–0.0050\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: PancakeSwap V3 NonfungiblePositionManager 0x46A15B0b27311cedF172AB29E4f4766fbE7F4364 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Hạn: 2026-12-15 15:00\n   Tiêu chí hoàn thành (DoD): 3 NFT vị thế thuộc Safe · tick là bội số của tickSpacing 50 · trượt giá khi khớp ≤ 1%\n6) [P1] DEV-106 · Đổi RPC của mọi ví ký (treasury/bot) sang kênh chống MEV, giới hạn trượt giá 1% (tối đa 2%)\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Hạn: 2026-12-15 18:00\n   Tiêu chí hoàn thành (DoD): eth_call tới 0x…48 trả về 0x30 (48Club) hoặc xác nhận PancakeSwap MEV Guard đã bật · gửi ảnh cấu hình\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
+  "en": "[STAMPY MM lead → Dev team (contracts · wallet · backend)] 12/12 07:19 (UTC+7)\nCurrent status: GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band).\nPhase: Phase 1 · Lock & watch (Dec 14–15)\n\n1) [P0] DEV-101 · Switch the existing $3,500 bot to watch-only — zero round-trip (wash) orders\n   Owner: Backend & bot team | Tool/contract: Bot server config · BscScan | Due: 2026-12-14 09:00\n   Definition of done: 0 swaps from bot wallets for 24h · bot addresses registered in the watch list\n2) [P0] DEV-102 · Launch whale watcher: subscribe pool 0x288D… Swap/Mint/Burn + STAMPY Transfer; alert on ≥$1,000 sells, −5%/30 min, LP changes, top-6 moves\n   Owner: Backend & bot team | Tool/contract: BSC RPC eth_getLogs/WSS · Telegram Bot API | Due: 2026-12-14 12:00\n   Definition of done: 5 test alert types received · p95 < 30 s after block · payload matches JSON spec\n3) [P0] DEV-103 · Create Gnosis Safe 3/5 multisig (CEO · Ton Corporation · 2 × One Company Foundation · 1 external)\n   Owner: CEO (signer) | Tool/contract: Safe{Wallet} app.safe.global (BSC) | Due: 2026-12-14 18:00\n   Definition of done: Safe address shared · 5 signers verified · 0-BNB test tx executed with 3/5 signatures\n4) [P0] DEV-104 · Lock LP NFT #7817341 in the UNCX V3 locker for 2 years (unlock 2028-12-15, 0.25 BNB)\n   Owner: Smart-contract team | Tool/contract: UNCX V3 Locker 0xfe88DAB083964C56429baa01F37eC2265AbF1557 | Due: 2026-12-15 11:00\n   Definition of done: Lock tx link published · GoPlus lp_holders.is_locked = 1 · fee-collect rights point to the Safe\n5) [P1] DEV-105 · Deploy Stage A 3-band: $2,800 USDT + 668k STAMPY → Band1 $0.0021–0.0028 / Band2 $0.0016–0.0021 / Band3 $0.0028–0.0050\n   Owner: Smart-contract team | Tool/contract: PancakeSwap V3 NonfungiblePositionManager 0x46A15B0b27311cedF172AB29E4f4766fbE7F4364 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Due: 2026-12-15 15:00\n   Definition of done: 3 position NFTs owned by the Safe · ticks are multiples of tickSpacing 50 · execution slippage ≤ 1%\n6) [P1] DEV-106 · Point every treasury/bot signer to an MEV-protected RPC; slippage cap 1% (hard max 2%)\n   Owner: Backend & bot team | Tool/contract: MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Due: 2026-12-15 18:00\n   Definition of done: eth_call to 0x…48 returns 0x30 (48Club) or PancakeSwap MEV Guard confirmed · config screenshot shared\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
  },
  "ops_copy_text": {
-  "ko": "[STAMPY MM팀장 → 운영팀 (커뮤니티·마케팅·재무)] 12/12 07:14 (UTC+7)\n현재 판단: 그린 · 정상 — 이번 주 실행표(잠금·감시·공지·3단 밴드)대로 진행합니다.\n단계: 1단계 · 잠금·감시 준비 (12/14~12/15)\n\n1) [P0] OPS-101 · 통합 공지(KO/VI/EN): LP 2년 잠금 링크 + 상위 6지갑 주소·용도 + 베스팅 일정 + 12/16~18 공개 바이백 $1만\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram · X · Website | 기한: 2026-12-15 20:00\n   완료 기준(DoD): 3채널 동시 게시 · 가격 약속·'같이 사자'·수익 보장 문구 0개 · 법무 확인 완료\n2) [P0] OPS-102 · 공식 컨트랙트 0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471 상단 고정 + '이 주소 외 전부 가짜' 안내\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram pin · X pin · Website header | 기한: 2026-12-14 18:00\n   완료 기준(DoD): TG·X·웹·Discord 4곳 고정 캡처 공유\n3) [P1] OPS-103 · DexScreener($299)·DEXTools($195) 등록 키트 준비: 로고 512px, 소개 3개 국어, 소셜, 잠금 링크\n   담당: 마케팅팀 | 도구/컨트랙트: DexScreener Enhanced Info · DEXTools | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 키트 폴더 공유 · 결제 직전 가격표 재확인\n4) [P1] OPS-104 · 회원 보상 즉시 매도 가능 지급 중단 → 90일 선형 베스팅 전환 안내문\n   담당: 법무·컴플라이언스 | 도구/컨트랙트: Reward policy doc | 기한: 2026-12-16 12:00\n   완료 기준(DoD): 안내문 3개 국어 확정 · 신규 보상 중 즉시 매도 가능 비중 0%\n5) [P2] OPS-105 · 루머 대응 매크로: '잠금·소각 링크로 확인하세요' 한 줄 + 링크, 논쟁 금지\n   담당: 커뮤니티팀 | 도구/컨트랙트: Moderator macro | 기한: 2026-12-15 12:00\n   완료 기준(DoD): 모더레이터 전원 매크로 등록\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
-  "vi": "[Trưởng nhóm MM STAMPY → Team Vận hành (cộng đồng · marketing · tài chính)] 12/12 07:14 (UTC+7)\nĐánh giá hiện tại: XANH · Bình thường — Chạy đúng lịch tuần này (khóa · giám sát · thông báo · 3 band).\nGiai đoạn: Giai đoạn 1 · Khóa LP & giám sát (14–15/12)\n\n1) [P0] OPS-101 · Thông báo tổng hợp (KO/VI/EN): link khóa LP 2 năm + địa chỉ & mục đích 6 ví top + lịch vesting + buyback công khai $10k ngày 16–18/12\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram · X · Website | Hạn: 2026-12-15 20:00\n   Tiêu chí hoàn thành (DoD): Đăng đồng thời 3 kênh · 0 câu hứa giá / rủ mua / cam kết lợi nhuận · pháp chế đã duyệt\n2) [P0] OPS-102 · Ghim hợp đồng chính thức 0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471 + cảnh báo 'mọi địa chỉ khác đều là giả'\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram pin · X pin · Website header | Hạn: 2026-12-14 18:00\n   Tiêu chí hoàn thành (DoD): Gửi ảnh chụp đã ghim ở 4 nơi: TG · X · web · Discord\n3) [P1] OPS-103 · Chuẩn bị bộ hồ sơ DexScreener ($299) & DEXTools ($195): logo 512px, mô tả 3 ngôn ngữ, mạng xã hội, link khóa\n   Phụ trách: Team marketing | Công cụ/Hợp đồng: DexScreener Enhanced Info · DEXTools | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): Chia sẻ thư mục hồ sơ · kiểm tra lại bảng giá ngay trước khi thanh toán\n4) [P1] OPS-104 · Ngừng trả thưởng có thể bán ngay → chuyển sang vesting tuyến tính 90 ngày, soạn thông báo\n   Phụ trách: Pháp chế & tuân thủ | Công cụ/Hợp đồng: Reward policy doc | Hạn: 2026-12-16 12:00\n   Tiêu chí hoàn thành (DoD): Thông báo 3 ngôn ngữ đã chốt · tỷ lệ thưởng bán được ngay = 0%\n5) [P2] OPS-105 · Macro trả lời tin đồn: 'Vui lòng kiểm tra qua link khóa/đốt' + link, không tranh cãi\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Moderator macro | Hạn: 2026-12-15 12:00\n   Tiêu chí hoàn thành (DoD): Toàn bộ moderator đã cài macro\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
-  "en": "[STAMPY MM lead → Ops team (community · marketing · finance)] 12/12 07:14 (UTC+7)\nCurrent status: GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band).\nPhase: Phase 1 · Lock & watch (Dec 14–15)\n\n1) [P0] OPS-101 · Unified announcement (KO/VI/EN): 2-year LP lock link + top-6 wallet addresses & purposes + vesting schedule + public $10k buyback Dec 16–18\n   Owner: Community team | Tool/contract: Telegram · X · Website | Due: 2026-12-15 20:00\n   Definition of done: Posted on 3 channels at once · 0 price promises / 'let's buy together' / profit guarantees · legal sign-off\n2) [P0] OPS-102 · Pin the official contract 0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471 + 'any other address is fake' notice\n   Owner: Community team | Tool/contract: Telegram pin · X pin · Website header | Due: 2026-12-14 18:00\n   Definition of done: Pinned screenshots from TG · X · web · Discord\n3) [P1] OPS-103 · Prepare DexScreener ($299) & DEXTools ($195) kit: 512px logo, 3-language description, socials, lock links\n   Owner: Marketing team | Tool/contract: DexScreener Enhanced Info · DEXTools | Due: 2026-12-18 18:00\n   Definition of done: Kit folder shared · price list re-checked right before payment\n4) [P1] OPS-104 · Stop instantly-sellable rewards → move to 90-day linear vesting; draft the notice\n   Owner: Legal & compliance | Tool/contract: Reward policy doc | Due: 2026-12-16 12:00\n   Definition of done: Notice final in 3 languages · instantly-sellable share of new rewards = 0%\n5) [P2] OPS-105 · Rumor macro: 'Verify via the lock/burn links' + links, no arguing\n   Owner: Community team | Tool/contract: Moderator macro | Due: 2026-12-15 12:00\n   Definition of done: All moderators have the macro installed\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
+  "ko": "[STAMPY MM팀장 → 운영팀 (커뮤니티·마케팅·재무)] 12/12 07:19 (UTC+7)\n현재 판단: 그린 · 정상 — 이번 주 실행표(잠금·감시·공지·3단 밴드)대로 진행합니다.\n단계: 1단계 · 잠금·감시 준비 (12/14~12/15)\n\n1) [P0] OPS-101 · 통합 공지(KO/VI/EN): LP 2년 잠금 링크 + 상위 6지갑 주소·용도 + 베스팅 일정 + 12/16~18 공개 바이백 $1만\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram · X · Website | 기한: 2026-12-15 20:00\n   완료 기준(DoD): 3채널 동시 게시 · 가격 약속·'같이 사자'·수익 보장 문구 0개 · 법무 확인 완료\n2) [P0] OPS-102 · 공식 컨트랙트 0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471 상단 고정 + '이 주소 외 전부 가짜' 안내\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram pin · X pin · Website header | 기한: 2026-12-14 18:00\n   완료 기준(DoD): TG·X·웹·Discord 4곳 고정 캡처 공유\n3) [P1] OPS-103 · DexScreener($299)·DEXTools($195) 등록 키트 준비: 로고 512px, 소개 3개 국어, 소셜, 잠금 링크\n   담당: 마케팅팀 | 도구/컨트랙트: DexScreener Enhanced Info · DEXTools | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 키트 폴더 공유 · 결제 직전 가격표 재확인\n4) [P1] OPS-104 · 회원 보상 즉시 매도 가능 지급 중단 → 90일 선형 베스팅 전환 안내문\n   담당: 법무·컴플라이언스 | 도구/컨트랙트: Reward policy doc | 기한: 2026-12-16 12:00\n   완료 기준(DoD): 안내문 3개 국어 확정 · 신규 보상 중 즉시 매도 가능 비중 0%\n5) [P2] OPS-105 · 루머 대응 매크로: '잠금·소각 링크로 확인하세요' 한 줄 + 링크, 논쟁 금지\n   담당: 커뮤니티팀 | 도구/컨트랙트: Moderator macro | 기한: 2026-12-15 12:00\n   완료 기준(DoD): 모더레이터 전원 매크로 등록\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
+  "vi": "[Trưởng nhóm MM STAMPY → Team Vận hành (cộng đồng · marketing · tài chính)] 12/12 07:19 (UTC+7)\nĐánh giá hiện tại: XANH · Bình thường — Chạy đúng lịch tuần này (khóa · giám sát · thông báo · 3 band).\nGiai đoạn: Giai đoạn 1 · Khóa LP & giám sát (14–15/12)\n\n1) [P0] OPS-101 · Thông báo tổng hợp (KO/VI/EN): link khóa LP 2 năm + địa chỉ & mục đích 6 ví top + lịch vesting + buyback công khai $10k ngày 16–18/12\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram · X · Website | Hạn: 2026-12-15 20:00\n   Tiêu chí hoàn thành (DoD): Đăng đồng thời 3 kênh · 0 câu hứa giá / rủ mua / cam kết lợi nhuận · pháp chế đã duyệt\n2) [P0] OPS-102 · Ghim hợp đồng chính thức 0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471 + cảnh báo 'mọi địa chỉ khác đều là giả'\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram pin · X pin · Website header | Hạn: 2026-12-14 18:00\n   Tiêu chí hoàn thành (DoD): Gửi ảnh chụp đã ghim ở 4 nơi: TG · X · web · Discord\n3) [P1] OPS-103 · Chuẩn bị bộ hồ sơ DexScreener ($299) & DEXTools ($195): logo 512px, mô tả 3 ngôn ngữ, mạng xã hội, link khóa\n   Phụ trách: Team marketing | Công cụ/Hợp đồng: DexScreener Enhanced Info · DEXTools | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): Chia sẻ thư mục hồ sơ · kiểm tra lại bảng giá ngay trước khi thanh toán\n4) [P1] OPS-104 · Ngừng trả thưởng có thể bán ngay → chuyển sang vesting tuyến tính 90 ngày, soạn thông báo\n   Phụ trách: Pháp chế & tuân thủ | Công cụ/Hợp đồng: Reward policy doc | Hạn: 2026-12-16 12:00\n   Tiêu chí hoàn thành (DoD): Thông báo 3 ngôn ngữ đã chốt · tỷ lệ thưởng bán được ngay = 0%\n5) [P2] OPS-105 · Macro trả lời tin đồn: 'Vui lòng kiểm tra qua link khóa/đốt' + link, không tranh cãi\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Moderator macro | Hạn: 2026-12-15 12:00\n   Tiêu chí hoàn thành (DoD): Toàn bộ moderator đã cài macro\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
+  "en": "[STAMPY MM lead → Ops team (community · marketing · finance)] 12/12 07:19 (UTC+7)\nCurrent status: GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band).\nPhase: Phase 1 · Lock & watch (Dec 14–15)\n\n1) [P0] OPS-101 · Unified announcement (KO/VI/EN): 2-year LP lock link + top-6 wallet addresses & purposes + vesting schedule + public $10k buyback Dec 16–18\n   Owner: Community team | Tool/contract: Telegram · X · Website | Due: 2026-12-15 20:00\n   Definition of done: Posted on 3 channels at once · 0 price promises / 'let's buy together' / profit guarantees · legal sign-off\n2) [P0] OPS-102 · Pin the official contract 0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471 + 'any other address is fake' notice\n   Owner: Community team | Tool/contract: Telegram pin · X pin · Website header | Due: 2026-12-14 18:00\n   Definition of done: Pinned screenshots from TG · X · web · Discord\n3) [P1] OPS-103 · Prepare DexScreener ($299) & DEXTools ($195) kit: 512px logo, 3-language description, socials, lock links\n   Owner: Marketing team | Tool/contract: DexScreener Enhanced Info · DEXTools | Due: 2026-12-18 18:00\n   Definition of done: Kit folder shared · price list re-checked right before payment\n4) [P1] OPS-104 · Stop instantly-sellable rewards → move to 90-day linear vesting; draft the notice\n   Owner: Legal & compliance | Tool/contract: Reward policy doc | Due: 2026-12-16 12:00\n   Definition of done: Notice final in 3 languages · instantly-sellable share of new rewards = 0%\n5) [P2] OPS-105 · Rumor macro: 'Verify via the lock/burn links' + links, no arguing\n   Owner: Community team | Tool/contract: Moderator macro | Due: 2026-12-15 12:00\n   Definition of done: All moderators have the macro installed\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
  },
  "history": [
   {
@@ -1125,6 +1125,15 @@
    "pool_usdt": 112027.01,
    "vol24": 808.3,
    "bnb24": 1.15,
+   "level": "green",
+   "sell10k_pct": -15.68
+  },
+  {
+   "t": "2026-12-12 07:19",
+   "price": 0.00250762,
+   "pool_usdt": 112027.01,
+   "vol24": 808.3,
+   "bnb24": 1.32,
    "level": "green",
    "sell10k_pct": -15.68
   }
