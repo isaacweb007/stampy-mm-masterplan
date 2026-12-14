@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""STAMPY 30-minute MM live feed - V6 (Python 3 standard library only).
+"""STAMPY 30-minute MM live feed - V8 (Python 3 standard library only).
 
 Layer 1  Data Collector : DexScreener, BSC RPC (pool + whale wallets), Binance/CoinGecko (BNB/BTC/CAKE), GoPlus (holders).
 Layer 2  MM Team Lead   : 30-minute deltas, 4-level circuit breaker, depth_matrix ($1k-$50k buy/sell),
                           mm_kpis (+-2% depth, fee APR, inventory, turnover), Plan A/B/C, P0/P1/P2 dev & ops tickets.
 Every human-readable string is emitted in 3 languages: {"ko": ..., "vi": ..., "en": ...}.
+V8 adds live_metrics: GeckoTerminal changes/trades/flow/volatility/holders + LP NFT owner + regime.
 Output: data/live-feed.json  (public file - only public on-chain / market data).
 """
 import json, math, os, sys, urllib.request, urllib.parse, datetime
@@ -168,6 +169,80 @@ def collect_holders():
             lp_locked = True
     return {"holders": int(r["holder_count"]) if r.get("holder_count") else None,
             "lp_locked": bool(lp_locked), "buy_tax": r.get("buy_tax"), "sell_tax": r.get("sell_tax")}
+
+
+# ------------------------------------------------------------ V8: live_metrics (same numbers as the browser engine)
+GT_BASE = "https://api.geckoterminal.com/api/v2/networks/bsc/"
+NPM_ADDR = "0x46A15B0b27311cedF172AB29E4f4766fbE7F4364"
+UNCX_V3 = "0xfe88dab083964c56429baa01f37ec2265abf1557"
+LP_NFT = 7817341
+
+
+def collect_live_metrics(chain):
+    """GeckoTerminal pool/trades/ohlcv/token-info + LP NFT owner. Best effort; missing parts stay None."""
+    lm = {"source": "geckoterminal+bsc-rpc", "errors": []}
+    try:
+        a = http_json(GT_BASE + "pools/" + PAIR)["data"]["attributes"]
+        pc, tx = a.get("price_change_percentage") or {}, (a.get("transactions") or {}).get("h24") or {}
+        lm.update({"chg": {k: float(pc[k]) if pc.get(k) is not None else None for k in ("m5", "m15", "m30", "h1", "h6", "h24")},
+                   "vol_h24": float((a.get("volume_usd") or {}).get("h24") or 0),
+                   "buys_h24": tx.get("buys"), "sells_h24": tx.get("sells"), "buyers_h24": tx.get("buyers"), "sellers_h24": tx.get("sellers")})
+    except Exception as e:
+        lm["errors"].append("gt-pool: %s" % e)
+    try:
+        tr = [x["attributes"] for x in http_json(GT_BASE + "pools/" + PAIR + "/trades")["data"]]
+        bv = sum(float(x["volume_in_usd"]) for x in tr if x["kind"] == "buy")
+        sells = [x for x in tr if x["kind"] != "buy"]
+        sv = sum(float(x["volume_in_usd"]) for x in sells)
+        big = max(sells, key=lambda x: float(x["volume_in_usd"])) if sells else None
+        bk = sorted(datetime.datetime.fromisoformat(x["block_timestamp"].replace("Z", "+00:00")).timestamp()
+                    for x in tr if x["kind"] == "buy" and 900 <= float(x["volume_in_usd"]) <= 1100)
+        pat = max([sum(1 for y in bk if 0 <= y - t0 <= 3600) for t0 in bk] or [0])
+        lm["flow"] = {"trades": len(tr), "buy_usd": round(bv, 2), "sell_usd": round(sv, 2), "net_usd": round(bv - sv, 2),
+                      "largest_sell_usd": round(float(big["volume_in_usd"]), 2) if big else 0,
+                      "largest_sell_from": big["tx_from_address"] if big else None,
+                      "split_buy_pattern_1h": pat, "split_buy_pattern": pat >= 5}
+    except Exception as e:
+        lm["errors"].append("gt-trades: %s" % e)
+    try:
+        o = http_json(GT_BASE + "pools/" + PAIR + "/ohlcv/minute?aggregate=15&limit=96")["data"]["attributes"]["ohlcv_list"][::-1]
+        r = [math.log(o[i][4] / o[i - 1][4]) for i in range(1, len(o)) if o[i][4] > 0 and o[i - 1][4] > 0]
+        if len(r) > 8:
+            mu = sum(r) / len(r)
+            lm["volatility_daily_pct"] = round(math.sqrt(sum((x - mu) ** 2 for x in r) / (len(r) - 1)) * math.sqrt(96) * 100, 2)
+    except Exception as e:
+        lm["errors"].append("gt-ohlcv: %s" % e)
+    try:
+        h = http_json(GT_BASE + "tokens/" + STAMPY + "/info")["data"]["attributes"].get("holders") or {}
+        lm["holders"] = h.get("count")
+        t10 = (h.get("distribution_percentage") or {}).get("top_10")
+        lm["top10_pct"] = float(t10) if t10 is not None else None
+    except Exception as e:
+        lm["errors"].append("gt-info: %s" % e)
+    try:
+        res = rpc_batch([("eth_call", [{"to": NPM_ADDR, "data": "0x6352211e" + hex(LP_NFT)[2:].rjust(64, "0")}, "latest"])])
+        owner = "0x" + res[0][-40:]
+        lm["lp_nft"] = {"id": LP_NFT, "owner": owner, "locked": owner.lower() == UNCX_V3}
+    except Exception as e:
+        lm["errors"].append("lp-owner: %s" % e)
+    ch = lm.get("chg") or {}
+    h1, h6, h24 = ch.get("h1"), ch.get("h6"), ch.get("h24")
+    ms = (lm.get("flow") or {}).get("largest_sell_usd") or 0
+    if (h1 is not None and h1 <= -10) or (h24 is not None and h24 <= -15):
+        rg = "dump"
+    elif ms >= 3000:
+        rg = "whale"
+    elif (h6 is not None and h6 >= 15) or (h24 is not None and h24 >= 15):
+        rg = "spike"
+    elif h24 is not None and h24 >= 5:
+        rg = "up"
+    else:
+        rg = "flat"
+    p = chain.get("price_onchain")
+    lm["regime"] = rg
+    lm["buyback_allowed"] = bool(p and p < 0.0027)
+    lm["triggers"] = {k: round(p * m, 7) for k, m in (("spike", 1.20), ("up", 1.05), ("down", 0.95), ("dump", 0.85))} if p else None
+    return lm
 
 
 # ------------------------------------------------------------ pool math (x*y=k full range + V3 ranges)
@@ -842,6 +917,10 @@ def main():
             chain["wallets"][k]["label"] = label
     p = chain["price_onchain"]
     an = analyze(dex, chain, mk, prev)
+    try:
+        live_m = collect_live_metrics(chain); sources["live_metrics"] = "geckoterminal"
+    except Exception as e:
+        live_m = None; errors.append("live_metrics: %s" % e)
     pos = full_range(chain)
     dm = depth_matrix(pos, p)
     kp = mm_kpis(chain, dex, pos, p)
@@ -894,6 +973,7 @@ def main():
         "dev_directives": dev, "ops_directives": ops,
         "dev_copy_text": dev_copy, "ops_copy_text": ops_copy,
         "history": hist,
+        "live_metrics": live_m,
         "disclaimer": L("공개 온체인·시장 데이터 기반 MM 운영 메모입니다. 투자 권유·가격 보장이 아니며, 자전거래·매수 담합을 권하지 않습니다.",
                         "Ghi chú vận hành MM dựa trên dữ liệu on-chain & thị trường công khai. Không phải khuyến nghị đầu tư hay cam kết giá; không khuyến khích wash trading hay thông đồng mua.",
                         "MM operations memo based on public on-chain & market data. Not investment advice or a price guarantee; we do not endorse wash trading or coordinated buying."),
