@@ -5,9 +5,9 @@
   "vi",
   "en"
  ],
- "updated_at": "2026-12-16 21:42:50",
+ "updated_at": "2026-12-17 05:27:54",
  "timezone": "Asia/Saigon (UTC+7)",
- "updated_at_iso": "2026-12-16T21:42:50+07:00",
+ "updated_at_iso": "2026-12-17T05:27:54+07:00",
  "next_update_hint_min": 30,
  "pair": "0x288Dc52188e9aFe9A6842D98d1646F3d262ca323",
  "token": "0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471",
@@ -22,48 +22,48 @@
  },
  "errors": [],
  "snapshot": {
-  "price": 0.0030152726612313603,
-  "price_dex": 0.003015,
-  "pool_usdt": 122875.68231002198,
-  "pool_stampy": 40740154.523064986,
+  "price": 0.0030093901491771674,
+  "price_dex": 0.003009,
+  "pool_usdt": 122755.85092014521,
+  "pool_stampy": 40780034.52306498,
   "liquidity_L": 2236089.022025465,
-  "tick": 58043,
-  "block": 139699231,
+  "tick": 58063,
+  "block": 139761221,
   "dex": {
-   "price": 0.003015,
+   "price": 0.003009,
    "chg_m5": null,
    "chg_h1": null,
-   "chg_h6": 0.07,
-   "chg_h24": 0.04,
+   "chg_h6": -0.2,
+   "chg_h24": -0.17,
    "vol_h1": null,
-   "vol_h6": 41.32,
-   "vol_h24": 80.86,
-   "buys_h6": 3,
-   "sells_h6": 0,
-   "buys_h24": 7,
-   "sells_h24": 1,
-   "liq_usd": 245718.35,
-   "fdv": 30152727
+   "vol_h6": 119.83,
+   "vol_h24": 199.47,
+   "buys_h6": 0,
+   "sells_h6": 1,
+   "buys_h24": 5,
+   "sells_h24": 2,
+   "liq_usd": 245478.88,
+   "fdv": 30093901
   },
   "market": {
    "BNB": {
-    "price": 424.58,
-    "chg24": -1.599,
-    "vol24_usd": 48051185.26353
+    "price": 428.96,
+    "chg24": -2.08,
+    "vol24_usd": 52165116.42884
    },
    "BTC": {
-    "price": 43639.41,
-    "chg24": -2.985,
-    "vol24_usd": 1330250842.5265245
+    "price": 44002.88,
+    "chg24": -2.965,
+    "vol24_usd": 1580716705.8227167
    },
    "CAKE": {
-    "price": 1.351,
-    "chg24": -0.148,
-    "vol24_usd": 1427710.3446
+    "price": 1.367,
+    "chg24": -0.146,
+    "vol24_usd": 1394202.43954
    }
   },
   "holders": {
-   "holders": 3038,
+   "holders": 3039,
    "lp_locked": false,
    "buy_tax": "0",
    "sell_tax": "0"
@@ -193,9 +193,9 @@
   "en": "GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band)."
  },
  "headline": {
-  "ko": "그린 · 정상 · 가격 $0.0030153 · 풀 USDT $122,876 · $1만 매도 -14.5% · ±2% 깊이 $2,476",
-  "vi": "XANH · Bình thường · Giá $0.0030153 · USDT pool $122,876 · Bán $10k -14.5% · Độ sâu ±2% $2,476",
-  "en": "GREEN · Normal · Price $0.0030153 · Pool USDT $122,876 · $10k sell -14.5% · ±2% depth $2,476"
+  "ko": "그린 · 정상 · 가격 $0.0030094 · 풀 USDT $122,756 · $1만 매도 -14.5% · ±2% 깊이 $2,474",
+  "vi": "XANH · Bình thường · Giá $0.0030094 · USDT pool $122,756 · Bán $10k -14.5% · Độ sâu ±2% $2,474",
+  "en": "GREEN · Normal · Price $0.0030094 · Pool USDT $122,756 · $10k sell -14.5% · ±2% depth $2,474"
  },
  "reasons": [
   {
@@ -205,9 +205,9 @@
   }
  ],
  "delta_30m": {
-  "price_pct": 0.025393926209882345,
-  "pool_usdt": 15.693926681939047,
-  "pool_usdt_pct": 0.012773830511013756,
+  "price_pct": -0.19509055117392649,
+  "pool_usdt": -119.83138987676648,
+  "pool_usdt_pct": -0.09752246142115037,
   "whale_sell_usd": 0,
   "whale_max_tokens": 0.0
  },
@@ -215,117 +215,117 @@
   {
    "size_usd": 1000,
    "buy": {
-    "avg_price": 0.0030473722462064532,
-    "end_price": 0.003064433733706341,
-    "impact_pct": 1.6304022222290326,
-    "slippage_bps": 106.45665776037649,
-    "stampy_out": 328151.5742767751,
-    "pool_usdt_after": 123856.67712035651
+    "avg_price": 0.003041451006074318,
+    "end_price": 0.003058503371158781,
+    "impact_pct": 1.6319991608612971,
+    "slippage_bps": 106.53605982566373,
+    "stampy_out": 328790.43522411585,
+    "pool_usdt_after": 123736.94145170767
    },
    "sell": {
-    "stampy_in": 331644.9662604063,
-    "avg_price": 0.0029835111981764873,
-    "end_price": 0.0029669002535659037,
-    "impact_pct": -1.604246550814492,
-    "slippage_bps": 105.33529343214498,
-    "usdt_out": 989.4664706567855,
-    "pool_usdt_after": 121869.71064969971
+    "stampy_in": 332293.2389718301,
+    "avg_price": 0.0029776672554899766,
+    "end_price": 0.002961065583698652,
+    "impact_pct": -1.6057926384762111,
+    "slippage_bps": 105.41303092875597,
+    "usdt_out": 989.4586969071242,
+    "pool_usdt_after": 121749.98275480054
    }
   },
   {
    "size_usd": 5000,
    "buy": {
-    "avg_price": 0.0031455422887512905,
-    "end_price": 0.0032650532987214113,
-    "impact_pct": 8.283849109289076,
-    "slippage_bps": 432.03266223603043,
-    "stampy_out": 1589551.034770824,
-    "pool_usdt_after": 127846.67712035651
+    "avg_price": 0.003139525108859364,
+    "end_price": 0.003258931523437103,
+    "impact_pct": 8.292091151031578,
+    "slippage_bps": 432.4296725626575,
+    "stampy_out": 1592597.551104337,
+    "pool_usdt_after": 127726.94145170767
    },
    "sell": {
-    "stampy_in": 1658224.8313020314,
-    "avg_price": 0.0028903980258292877,
-    "end_price": 0.0027846005531148937,
-    "impact_pct": -7.65012435135024,
-    "slippage_bps": 414.14044244700966,
-    "usdt_out": 4792.929778776495,
-    "pool_usdt_after": 118066.24734158
+    "stampy_in": 1661466.1948591506,
+    "avg_price": 0.0028846493517151353,
+    "end_price": 0.0027789565398456157,
+    "impact_pct": -7.657153041275066,
+    "slippage_bps": 414.50523620587654,
+    "usdt_out": 4792.747381897061,
+    "pool_usdt_after": 117946.6940698106
    }
   },
   {
    "size_usd": 10000,
    "buy": {
-    "avg_price": 0.0032682548419322994,
-    "end_price": 0.0035247721239993336,
-    "impact_pct": 16.897293213937957,
-    "slippage_bps": 839.0026678304707,
-    "stampy_out": 3059736.9188284203,
-    "pool_usdt_after": 132834.1771203565
+    "avg_price": 0.003262117737340619,
+    "end_price": 0.003518411058576709,
+    "impact_pct": 16.914420668876005,
+    "slippage_bps": 839.7966884837205,
+    "stampy_out": 3065493.2792684287,
+    "pool_usdt_after": 132714.44145170768
    },
    "sell": {
-    "stampy_in": 3316449.662604063,
-    "avg_price": 0.00278187279183952,
-    "end_price": 0.0025794204282497805,
-    "impact_pct": -14.454819910169881,
-    "slippage_bps": 774.0589180964008,
-    "usdt_out": 9225.941081903598,
-    "pool_usdt_after": 113633.2360384529
+    "stampy_in": 3322932.389718301,
+    "avg_price": 0.0027762422448147604,
+    "end_price": 0.002574011086023627,
+    "impact_pct": -14.467351907581083,
+    "slippage_bps": 774.7347230007873,
+    "usdt_out": 9225.265276999213,
+    "pool_usdt_after": 113514.17617470845
    }
   },
   {
    "size_usd": 25000,
    "buy": {
-    "avg_price": 0.003636392501475335,
-    "end_price": 0.0043635577265603385,
-    "impact_pct": 44.71519550004386,
-    "slippage_bps": 2059.9126846138183,
-    "stampy_out": 6874945.427331388,
-    "pool_usdt_after": 147796.6771203565
+    "avg_price": 0.003629895622784381,
+    "end_price": 0.004356478629273537,
+    "impact_pct": 44.76283942328625,
+    "slippage_bps": 2061.897736246905,
+    "stampy_out": 6887250.377966315,
+    "pool_usdt_after": 147676.94145170768
    },
    "sell": {
-    "stampy_in": 8291124.1565101575,
-    "avg_price": 0.002500244189228901,
-    "end_price": 0.0020835909116609986,
-    "impact_pct": -30.898756240169888,
-    "slippage_bps": 1708.0660022040418,
-    "usdt_out": 20729.834994489895,
-    "pool_usdt_after": 102129.3421258666
+    "stampy_in": 8307330.974295753,
+    "avg_price": 0.0024949557814055424,
+    "end_price": 0.0020788416151314337,
+    "impact_pct": -30.921498639854516,
+    "slippage_bps": 1709.430623052589,
+    "usdt_out": 20726.423442368527,
+    "pool_usdt_after": 102013.01800933914
    }
   },
   {
    "size_usd": 50000,
    "buy": {
-    "avg_price": 0.004249955267380381,
-    "end_price": 0.005960297486586133,
-    "impact_pct": 97.67026588408424,
-    "slippage_bps": 4094.7627125860263,
-    "stampy_out": 11764829.710977022,
-    "pool_usdt_after": 172734.1771203565
+    "avg_price": 0.0042428587651906526,
+    "end_price": 0.0059520211313616265,
+    "impact_pct": 97.78163801689317,
+    "slippage_bps": 4098.732815852215,
+    "stampy_out": 11784507.278491333,
+    "pool_usdt_after": 172614.44145170768
    },
    "sell": {
-    "stampy_in": 16582248.313020315,
-    "avg_price": 0.00213928586292471,
-    "end_price": 0.0015254052741546591,
-    "impact_pct": -49.41070193195323,
-    "slippage_bps": 2905.166121689704,
-    "usdt_out": 35474.16939155148,
-    "pool_usdt_after": 87385.00772880502
+    "stampy_in": 16614661.948591506,
+    "avg_price": 0.0021345110858427595,
+    "end_price": 0.0015215720626806245,
+    "impact_pct": -49.43918909628068,
+    "slippage_bps": 2907.1639766403136,
+    "usdt_out": 35464.18011679844,
+    "pool_usdt_after": 87275.26133490923
    }
   }
  ],
  "mm_kpis": {
-  "depth_plus2_usd": 1225.5734182031752,
-  "depth_minus2_usd": 1250.4594179071225,
-  "depth_2pct_total_usd": 2476.0328361102975,
-  "fee_24h_usd": 0.20215,
-  "fee_24h_lp_usd": 0.137462,
-  "fee_apr_pct": 0.030028180120284492,
-  "fee_apr_lp_pct": 0.020419162481793453,
-  "inventory_usdt_pct": 50.0,
+  "depth_plus2_usd": 1224.379003132644,
+  "depth_minus2_usd": 1249.2407495257455,
+  "depth_2pct_total_usd": 2473.619752658389,
+  "fee_24h_usd": 0.49867500000000003,
+  "fee_24h_lp_usd": 0.33909900000000004,
+  "fee_apr_pct": 0.07414746753251891,
+  "fee_apr_lp_pct": 0.050420277922112865,
+  "inventory_usdt_pct": 49.99999999999999,
   "inventory_stampy_pct": 50.0,
-  "turnover_pct": 0.03290759465236656,
-  "tvl_usd": 245718.354240713,
-  "volume_24h_usd": 80.86,
+  "turnover_pct": 0.08125749866577414,
+  "tvl_usd": 245478.88290341536,
+  "volume_24h_usd": 199.47,
   "method": "full-range x*y=k model from on-chain pool balances, fee 0.25% applied before price move"
  },
  "band_stages": [
@@ -334,133 +334,133 @@
    "usdt_budget": 0,
    "position_value_usd": 0,
    "bands": [],
-   "sell10k_pct": -14.454819910169881,
-   "sell50k_pct": -49.41070193195323,
-   "depth_plus2_usd": 1225.5734182031752,
-   "depth_minus2_usd": 1250.4594179071225
+   "sell10k_pct": -14.467351907581083,
+   "sell50k_pct": -49.43918909628068,
+   "depth_plus2_usd": 1224.379003132644,
+   "depth_minus2_usd": 1249.2407495257455
   },
   {
    "stage": "A",
    "usdt_budget": 2800,
-   "position_value_usd": 3381.683073334868,
+   "position_value_usd": 3384.5666728435353,
    "bands": [
     {
      "band": "band1",
      "lower": 0.0021,
      "upper": 0.0028,
      "share": 0.45,
-     "L": 214656.45113358815,
-     "usdt": 1521.7573830006907,
+     "L": 214839.4911239119,
+     "usdt": 1523.055002779591,
      "stampy": 0.0,
-     "value_usd": 1521.7573830006907
+     "value_usd": 1523.055002779591
     },
     {
      "band": "band2",
      "lower": 0.0016,
      "upper": 0.0021,
      "share": 0.35,
-     "L": 203164.85667273187,
-     "usdt": 1183.5890756672036,
+     "L": 203338.0976501314,
+     "usdt": 1184.5983354952373,
      "stampy": 0.0,
-     "value_usd": 1183.5890756672036
+     "value_usd": 1184.5983354952373
     },
     {
      "band": "band3",
      "lower": 0.0028,
      "upper": 0.005,
      "share": 0.2,
-     "L": 47410.39735658324,
-     "usdt": 94.65354133210553,
-     "stampy": 192912.26323039178,
-     "value_usd": 676.3366146669737
+     "L": 47530.74968092038,
+     "usdt": 92.34666172517156,
+     "stampy": 194247.55311416462,
+     "value_usd": 676.9133345687071
     }
    ],
-   "sell10k_pct": -13.732791886972151,
-   "sell50k_pct": -47.023018295432394,
-   "depth_plus2_usd": 1251.5432191550115,
-   "depth_minus2_usd": 1276.9565511665955
+   "sell10k_pct": -13.732538091519297,
+   "sell50k_pct": -47.05534890240237,
+   "depth_plus2_usd": 1250.3893199695137,
+   "depth_minus2_usd": 1275.7792213694784
   },
   {
    "stage": "B",
    "usdt_budget": 52800,
-   "position_value_usd": 63768.880811457515,
+   "position_value_usd": 63823.25725933524,
    "bands": [
     {
      "band": "band1",
      "lower": 0.0021,
      "upper": 0.0028,
      "share": 0.45,
-     "L": 4047807.3642333774,
-     "usdt": 28695.996365155883,
+     "L": 4051258.9754794813,
+     "usdt": 28720.465766700858,
      "stampy": 0.0,
-     "value_usd": 28695.996365155883
+     "value_usd": 28720.465766700858
     },
     {
      "band": "band2",
      "lower": 0.0016,
      "upper": 0.0021,
      "share": 0.35,
-     "L": 3831108.725828659,
-     "usdt": 22319.10828401013,
+     "L": 3834375.555688192,
+     "usdt": 22338.14004076733,
      "stampy": 0.0,
-     "value_usd": 22319.10828401013
+     "value_usd": 22338.14004076733
     },
     {
      "band": "band3",
      "lower": 0.0028,
      "upper": 0.005,
      "share": 0.2,
-     "L": 894024.6358669983,
-     "usdt": 1784.89535083399,
-     "stampy": 3637774.106630245,
-     "value_usd": 12753.776162291502
+     "L": 896294.1368402129,
+     "usdt": 1741.3941925318063,
+     "stampy": 3662953.8587242467,
+     "value_usd": 12764.651451867048
     }
    ],
-   "sell10k_pct": -8.921695709422938,
-   "sell50k_pct": -26.122860315487138,
-   "depth_plus2_usd": 1715.289664723516,
-   "depth_minus2_usd": 1750.1196450857508
+   "sell10k_pct": -8.83487757513578,
+   "sell50k_pct": -26.065717799004496,
+   "depth_plus2_usd": 1714.8592634850459,
+   "depth_minus2_usd": 1749.680504293279
   },
   {
    "stage": "C",
    "usdt_budget": 142800,
-   "position_value_usd": 172465.83674007826,
+   "position_value_usd": 172612.90031502032,
    "bands": [
     {
      "band": "band1",
      "lower": 0.0021,
      "upper": 0.0028,
      "share": 0.45,
-     "L": 10947479.007812995,
-     "usdt": 77609.62653303522,
+     "L": 10956814.047319507,
+     "usdt": 77675.80514175915,
      "stampy": 0.0,
-     "value_usd": 77609.62653303522
+     "value_usd": 77675.80514175915
     },
     {
      "band": "band2",
      "lower": 0.0016,
      "upper": 0.0021,
      "share": 0.35,
-     "L": 10361407.690309325,
-     "usdt": 60363.04285902739,
+     "L": 10370242.980156703,
+     "usdt": 60414.51511025711,
      "stampy": 0.0,
-     "value_usd": 60363.04285902739
+     "value_usd": 60414.51511025711
     },
     {
      "band": "band3",
      "lower": 0.0028,
      "upper": 0.005,
      "share": 0.2,
-     "L": 2417930.265185745,
-     "usdt": 4827.3306079373815,
-     "stampy": 9838525.42474998,
-     "value_usd": 34493.16734801565
+     "L": 2424068.2337269397,
+     "usdt": 4709.67974798375,
+     "stampy": 9906625.208822396,
+     "value_usd": 34522.58006300407
     }
    ],
-   "sell10k_pct": -7.220950857336916,
-   "sell50k_pct": -16.33873494689464,
-   "depth_plus2_usd": 2550.033266746823,
-   "depth_minus2_usd": 2601.81321414023
+   "sell10k_pct": -7.102984978062798,
+   "sell50k_pct": -16.239997178890476,
+   "depth_plus2_usd": 2550.9051618130043,
+   "depth_minus2_usd": 2602.7028135561204
   }
  ],
  "market_signals": [
@@ -471,13 +471,13 @@
     "vi": "BNB (đồng nền của BSC)",
     "en": "BNB (BSC base asset)"
    },
-   "price": 424.58,
-   "chg24": -1.599,
+   "price": 428.96,
+   "chg24": -2.08,
    "impact": "medium",
    "summary": {
-    "ko": "BNB 24시간 -1.6% — STAMPY에 주는 외부 바람은 약합니다.",
-    "vi": "BNB 24h -1.6% — tác động bên ngoài lên STAMPY là nhỏ.",
-    "en": "BNB 24h -1.6% — little external pressure on STAMPY."
+    "ko": "BNB 24시간 -2.1% — STAMPY에 주는 외부 바람은 약합니다.",
+    "vi": "BNB 24h -2.1% — tác động bên ngoài lên STAMPY là nhỏ.",
+    "en": "BNB 24h -2.1% — little external pressure on STAMPY."
    },
    "action": {
     "ko": "계획된 일정(잠금·감시·공지)대로 진행합니다.",
@@ -492,8 +492,8 @@
     "vi": "BTC (tâm lý toàn thị trường)",
     "en": "BTC (overall market mood)"
    },
-   "price": 43639.41,
-   "chg24": -2.985,
+   "price": 44002.88,
+   "chg24": -2.965,
    "impact": "low",
    "summary": {
     "ko": "BTC 24시간 -3.0% — 시장 날씨는 무난합니다.",
@@ -513,8 +513,8 @@
     "vi": "CAKE (độ sôi động của PancakeSwap)",
     "en": "CAKE (PancakeSwap activity)"
    },
-   "price": 1.351,
-   "chg24": -0.148,
+   "price": 1.367,
+   "chg24": -0.146,
    "impact": "low",
    "summary": {
     "ko": "CAKE 24시간 -0.1% — 팬케익스왑 분위기는 평소와 같습니다.",
@@ -799,9 +799,9 @@
     "en": "Plan B · 3-band +$50,000 (Dec 28)"
    },
    "summary": {
-    "ko": "Band1 $28,696 / Band2 $22,319 USDT + Band3 STAMPY 3,637,774개 (Safe 보관).",
-    "vi": "Band1 $28,696 / Band2 $22,319 USDT + Band3 3,637,774 STAMPY (giữ trong Safe).",
-    "en": "Band1 $28,696 / Band2 $22,319 USDT + Band3 3,637,774 STAMPY (held by the Safe)."
+    "ko": "Band1 $28,720 / Band2 $22,338 USDT + Band3 STAMPY 3,662,953개 (Safe 보관).",
+    "vi": "Band1 $28,720 / Band2 $22,338 USDT + Band3 3,662,953 STAMPY (giữ trong Safe).",
+    "en": "Band1 $28,720 / Band2 $22,338 USDT + Band3 3,662,953 STAMPY (held by the Safe)."
    },
    "action": {
     "ko": "DEV-301 + DEV-302(리밸런싱 제안 봇).",
@@ -815,9 +815,9 @@
     "en": "2026-12-28"
    },
    "expected": {
-    "ko": "$1만 매도 충격 -14.5% → -8.9%, ±2% 깊이 $3,465.",
-    "vi": "Tác động bán $10k -14.5% → -8.9%, độ sâu ±2% $3,465.",
-    "en": "$10k sell impact -14.5% → -8.9%, ±2% depth $3,465."
+    "ko": "$1만 매도 충격 -14.5% → -8.8%, ±2% 깊이 $3,465.",
+    "vi": "Tác động bán $10k -14.5% → -8.8%, độ sâu ±2% $3,465.",
+    "en": "$10k sell impact -14.5% → -8.8%, ±2% depth $3,465."
    }
   },
   {
@@ -844,9 +844,9 @@
     "en": "2027-01-20"
    },
    "expected": {
-    "ko": "$1만 매도 충격 -14.5% → -7.2%. CEX 협의 체력의 바닥.",
-    "vi": "Tác động bán $10k -14.5% → -7.2%. Nền tảng để đàm phán CEX.",
-    "en": "$10k sell impact -14.5% → -7.2%. Baseline strength for CEX talks."
+    "ko": "$1만 매도 충격 -14.5% → -7.1%. CEX 협의 체력의 바닥.",
+    "vi": "Tác động bán $10k -14.5% → -7.1%. Nền tảng để đàm phán CEX.",
+    "en": "$10k sell impact -14.5% → -7.1%. Baseline strength for CEX talks."
    }
   }
  ],
@@ -1014,14 +1014,14 @@
   }
  ],
  "dev_copy_text": {
-  "ko": "[STAMPY MM팀장 → 개발팀 (컨트랙트·지갑·백엔드)] 12/16 21:42 (UTC+7)\n현재 판단: 그린 · 정상 — 이번 주 실행표(잠금·감시·공지·3단 밴드)대로 진행합니다.\n단계: 2단계 · 공개 바이백 1차 (12/16~12/18)\n\n1) [P0] DEV-201 · 팀 15억·시드 10억·전략 5억 STAMPY를 베스팅 계약으로 이전 (팀 1년 절벽+36개월, 시드·전략 1년 잠금+10개월)\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: UNCX Token Vesting · Safe 3/5 | 기한: 2026-12-16 10:00\n   완료 기준(DoD): 30억 개 잠금 확인 링크 3개 공개 · 지갑 잔고 0 확인\n2) [P0] DEV-202 · TWAP 바이백 봇: $10,000 / 72시간 = 72조각(평균 $139 ±20%), 30~90분 무작위, minOut=QuoterV2×0.99, deadline 120초\n   담당: 백엔드·봇팀 | 도구/컨트랙트: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | 기한: 2026-12-16 10:00\n   완료 기준(DoD): 72조각 전부 MEV 보호 체결 · 평균 미끄러짐 < 50bps · 24h +10% 상승 시 자동 일시정지 동작 확인\n3) [P0] DEV-203 · 매입분 즉시 dEaD 주소 소각 + 소각 원장(JSON/CSV: 시각·tx·수량·평균가) 자동 생성\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: 0x000000000000000000000000000000000000dEaD | 기한: 2026-12-18 21:00\n   완료 기준(DoD): 원장 합계 = 온체인 dEaD 증가량 (오차 0)\n4) [P1] DEV-204 · 봇 지갑에는 하루치($3,400)만 충전, 개인키는 HSM/사람 보관, 감시봇은 키 없이 운영\n   담당: 백엔드·봇팀 | 도구/컨트랙트: Hot wallet policy | 기한: 2026-12-16 18:00\n   완료 기준(DoD): 잔고 상한 알림 설정 · 키 접근 로그\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
-  "vi": "[Trưởng nhóm MM STAMPY → Team Dev (hợp đồng · ví · backend)] 12/16 21:42 (UTC+7)\nĐánh giá hiện tại: XANH · Bình thường — Chạy đúng lịch tuần này (khóa · giám sát · thông báo · 3 band).\nGiai đoạn: Giai đoạn 2 · Buyback công khai đợt 1 (16–18/12)\n\n1) [P0] DEV-201 · Chuyển 1.5 tỷ (team) · 1 tỷ (seed) · 0.5 tỷ (chiến lược) STAMPY vào hợp đồng vesting (team: cliff 1 năm + 36 tháng; seed/chiến lược: khóa 1 năm + 10 tháng)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: UNCX Token Vesting · Safe 3/5 | Hạn: 2026-12-16 10:00\n   Tiêu chí hoàn thành (DoD): Công khai 3 link xác nhận khóa 3 tỷ token · số dư ví gốc = 0\n2) [P0] DEV-202 · Bot buyback TWAP: $10,000 / 72 giờ = 72 lệnh (trung bình $139 ±20%), ngẫu nhiên 30–90 phút, minOut = QuoterV2 × 0.99, deadline 120 giây\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Hạn: 2026-12-16 10:00\n   Tiêu chí hoàn thành (DoD): 72 lệnh đều khớp qua kênh chống MEV · trượt giá TB < 50 bps · tự tạm dừng khi giá +10%/24h\n3) [P0] DEV-203 · Đốt ngay lượng mua về vào địa chỉ dEaD + tự tạo sổ đốt (JSON/CSV: thời gian · tx · số lượng · giá TB)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: 0x000000000000000000000000000000000000dEaD | Hạn: 2026-12-18 21:00\n   Tiêu chí hoàn thành (DoD): Tổng sổ đốt = lượng tăng on-chain tại dEaD (sai số 0)\n4) [P1] DEV-204 · Ví bot chỉ nạp đủ 1 ngày ($3,400), private key giữ bằng HSM/người, bot giám sát chạy không cần key\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: Hot wallet policy | Hạn: 2026-12-16 18:00\n   Tiêu chí hoàn thành (DoD): Đặt cảnh báo trần số dư · log truy cập key\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
-  "en": "[STAMPY MM lead → Dev team (contracts · wallet · backend)] 12/16 21:42 (UTC+7)\nCurrent status: GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band).\nPhase: Phase 2 · Public buyback #1 (Dec 16–18)\n\n1) [P0] DEV-201 · Move team 1.5B · seed 1.0B · strategic 0.5B STAMPY into vesting (team: 1-yr cliff + 36 mo; seed/strategic: 1-yr lock + 10 mo)\n   Owner: Smart-contract team | Tool/contract: UNCX Token Vesting · Safe 3/5 | Due: 2026-12-16 10:00\n   Definition of done: 3 lock-proof links for 3B tokens published · source wallets at 0\n2) [P0] DEV-202 · TWAP buyback bot: $10,000 / 72h = 72 slices (avg $139 ±20%), random 30–90 min, minOut = QuoterV2 × 0.99, deadline 120 s\n   Owner: Backend & bot team | Tool/contract: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Due: 2026-12-16 10:00\n   Definition of done: All 72 slices filled via MEV protection · avg slippage < 50 bps · auto-pause on +10%/24h verified\n3) [P0] DEV-203 · Burn every fill to dEaD immediately + auto-generate a burn ledger (JSON/CSV: time · tx · qty · avg price)\n   Owner: Smart-contract team | Tool/contract: 0x000000000000000000000000000000000000dEaD | Due: 2026-12-18 21:00\n   Definition of done: Ledger total = on-chain dEaD balance increase (0 diff)\n4) [P1] DEV-204 · Bot hot wallet funded with 1 day only ($3,400); keys in HSM/human custody; watcher runs keyless\n   Owner: Backend & bot team | Tool/contract: Hot wallet policy | Due: 2026-12-16 18:00\n   Definition of done: Balance-cap alert set · key-access log on\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
+  "ko": "[STAMPY MM팀장 → 개발팀 (컨트랙트·지갑·백엔드)] 12/17 05:27 (UTC+7)\n현재 판단: 그린 · 정상 — 이번 주 실행표(잠금·감시·공지·3단 밴드)대로 진행합니다.\n단계: 2단계 · 공개 바이백 1차 (12/16~12/18)\n\n1) [P0] DEV-201 · 팀 15억·시드 10억·전략 5억 STAMPY를 베스팅 계약으로 이전 (팀 1년 절벽+36개월, 시드·전략 1년 잠금+10개월)\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: UNCX Token Vesting · Safe 3/5 | 기한: 2026-12-16 10:00\n   완료 기준(DoD): 30억 개 잠금 확인 링크 3개 공개 · 지갑 잔고 0 확인\n2) [P0] DEV-202 · TWAP 바이백 봇: $10,000 / 72시간 = 72조각(평균 $139 ±20%), 30~90분 무작위, minOut=QuoterV2×0.99, deadline 120초\n   담당: 백엔드·봇팀 | 도구/컨트랙트: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | 기한: 2026-12-16 10:00\n   완료 기준(DoD): 72조각 전부 MEV 보호 체결 · 평균 미끄러짐 < 50bps · 24h +10% 상승 시 자동 일시정지 동작 확인\n3) [P0] DEV-203 · 매입분 즉시 dEaD 주소 소각 + 소각 원장(JSON/CSV: 시각·tx·수량·평균가) 자동 생성\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: 0x000000000000000000000000000000000000dEaD | 기한: 2026-12-18 21:00\n   완료 기준(DoD): 원장 합계 = 온체인 dEaD 증가량 (오차 0)\n4) [P1] DEV-204 · 봇 지갑에는 하루치($3,400)만 충전, 개인키는 HSM/사람 보관, 감시봇은 키 없이 운영\n   담당: 백엔드·봇팀 | 도구/컨트랙트: Hot wallet policy | 기한: 2026-12-16 18:00\n   완료 기준(DoD): 잔고 상한 알림 설정 · 키 접근 로그\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
+  "vi": "[Trưởng nhóm MM STAMPY → Team Dev (hợp đồng · ví · backend)] 12/17 05:27 (UTC+7)\nĐánh giá hiện tại: XANH · Bình thường — Chạy đúng lịch tuần này (khóa · giám sát · thông báo · 3 band).\nGiai đoạn: Giai đoạn 2 · Buyback công khai đợt 1 (16–18/12)\n\n1) [P0] DEV-201 · Chuyển 1.5 tỷ (team) · 1 tỷ (seed) · 0.5 tỷ (chiến lược) STAMPY vào hợp đồng vesting (team: cliff 1 năm + 36 tháng; seed/chiến lược: khóa 1 năm + 10 tháng)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: UNCX Token Vesting · Safe 3/5 | Hạn: 2026-12-16 10:00\n   Tiêu chí hoàn thành (DoD): Công khai 3 link xác nhận khóa 3 tỷ token · số dư ví gốc = 0\n2) [P0] DEV-202 · Bot buyback TWAP: $10,000 / 72 giờ = 72 lệnh (trung bình $139 ±20%), ngẫu nhiên 30–90 phút, minOut = QuoterV2 × 0.99, deadline 120 giây\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Hạn: 2026-12-16 10:00\n   Tiêu chí hoàn thành (DoD): 72 lệnh đều khớp qua kênh chống MEV · trượt giá TB < 50 bps · tự tạm dừng khi giá +10%/24h\n3) [P0] DEV-203 · Đốt ngay lượng mua về vào địa chỉ dEaD + tự tạo sổ đốt (JSON/CSV: thời gian · tx · số lượng · giá TB)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: 0x000000000000000000000000000000000000dEaD | Hạn: 2026-12-18 21:00\n   Tiêu chí hoàn thành (DoD): Tổng sổ đốt = lượng tăng on-chain tại dEaD (sai số 0)\n4) [P1] DEV-204 · Ví bot chỉ nạp đủ 1 ngày ($3,400), private key giữ bằng HSM/người, bot giám sát chạy không cần key\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: Hot wallet policy | Hạn: 2026-12-16 18:00\n   Tiêu chí hoàn thành (DoD): Đặt cảnh báo trần số dư · log truy cập key\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
+  "en": "[STAMPY MM lead → Dev team (contracts · wallet · backend)] 12/17 05:27 (UTC+7)\nCurrent status: GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band).\nPhase: Phase 2 · Public buyback #1 (Dec 16–18)\n\n1) [P0] DEV-201 · Move team 1.5B · seed 1.0B · strategic 0.5B STAMPY into vesting (team: 1-yr cliff + 36 mo; seed/strategic: 1-yr lock + 10 mo)\n   Owner: Smart-contract team | Tool/contract: UNCX Token Vesting · Safe 3/5 | Due: 2026-12-16 10:00\n   Definition of done: 3 lock-proof links for 3B tokens published · source wallets at 0\n2) [P0] DEV-202 · TWAP buyback bot: $10,000 / 72h = 72 slices (avg $139 ±20%), random 30–90 min, minOut = QuoterV2 × 0.99, deadline 120 s\n   Owner: Backend & bot team | Tool/contract: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Due: 2026-12-16 10:00\n   Definition of done: All 72 slices filled via MEV protection · avg slippage < 50 bps · auto-pause on +10%/24h verified\n3) [P0] DEV-203 · Burn every fill to dEaD immediately + auto-generate a burn ledger (JSON/CSV: time · tx · qty · avg price)\n   Owner: Smart-contract team | Tool/contract: 0x000000000000000000000000000000000000dEaD | Due: 2026-12-18 21:00\n   Definition of done: Ledger total = on-chain dEaD balance increase (0 diff)\n4) [P1] DEV-204 · Bot hot wallet funded with 1 day only ($3,400); keys in HSM/human custody; watcher runs keyless\n   Owner: Backend & bot team | Tool/contract: Hot wallet policy | Due: 2026-12-16 18:00\n   Definition of done: Balance-cap alert set · key-access log on\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
  },
  "ops_copy_text": {
-  "ko": "[STAMPY MM팀장 → 운영팀 (커뮤니티·마케팅·재무)] 12/16 21:42 (UTC+7)\n현재 판단: 그린 · 정상 — 이번 주 실행표(잠금·감시·공지·3단 밴드)대로 진행합니다.\n단계: 2단계 · 공개 바이백 1차 (12/16~12/18)\n\n1) [P0] OPS-201 · 매일 21:00 바이백 결과 공지(매입량·평균가·소각 tx 링크)\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram · X | 기한: 2026-12-16~18 21:00\n   완료 기준(DoD): 3일 연속 · 숫자 오류 0 · 3개 국어\n2) [P1] OPS-202 · 4개 정보 사이트 신청 접수\n   담당: 마케팅팀 | 도구/컨트랙트: DexScreener · DEXTools · CoinGecko · CMC | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 접수 확인 메일 4건\n3) [P1] OPS-203 · 바이백 $10,000 회계 처리 + '도장 소각분 선집행' 근거 문서화\n   담당: 재무팀 | 도구/컨트랙트: Finance ledger | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 재무 원장·온체인 일치\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
-  "vi": "[Trưởng nhóm MM STAMPY → Team Vận hành (cộng đồng · marketing · tài chính)] 12/16 21:42 (UTC+7)\nĐánh giá hiện tại: XANH · Bình thường — Chạy đúng lịch tuần này (khóa · giám sát · thông báo · 3 band).\nGiai đoạn: Giai đoạn 2 · Buyback công khai đợt 1 (16–18/12)\n\n1) [P0] OPS-201 · Mỗi ngày 21:00 công bố kết quả buyback (số lượng · giá TB · link tx đốt)\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram · X | Hạn: 2026-12-16~18 21:00\n   Tiêu chí hoàn thành (DoD): 3 ngày liên tiếp · 0 lỗi số liệu · 3 ngôn ngữ\n2) [P1] OPS-202 · Nộp hồ sơ lên 4 trang thông tin\n   Phụ trách: Team marketing | Công cụ/Hợp đồng: DexScreener · DEXTools · CoinGecko · CMC | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): 4 email xác nhận đã nhận hồ sơ\n3) [P1] OPS-203 · Hạch toán buyback $10,000 + lập hồ sơ cơ sở 'đốt trước phần doanh thu tem'\n   Phụ trách: Team tài chính | Công cụ/Hợp đồng: Finance ledger | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): Sổ tài chính khớp on-chain\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
-  "en": "[STAMPY MM lead → Ops team (community · marketing · finance)] 12/16 21:42 (UTC+7)\nCurrent status: GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band).\nPhase: Phase 2 · Public buyback #1 (Dec 16–18)\n\n1) [P0] OPS-201 · Daily 21:00 buyback report (qty · avg price · burn tx links)\n   Owner: Community team | Tool/contract: Telegram · X | Due: 2026-12-16~18 21:00\n   Definition of done: 3 days in a row · 0 number errors · 3 languages\n2) [P1] OPS-202 · Submit applications to 4 info sites\n   Owner: Marketing team | Tool/contract: DexScreener · DEXTools · CoinGecko · CMC | Due: 2026-12-18 18:00\n   Definition of done: 4 confirmation emails\n3) [P1] OPS-203 · Book the $10,000 buyback + document it as 'stamp-burn pre-execution'\n   Owner: Finance team | Tool/contract: Finance ledger | Due: 2026-12-18 18:00\n   Definition of done: Ledger reconciles with on-chain\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
+  "ko": "[STAMPY MM팀장 → 운영팀 (커뮤니티·마케팅·재무)] 12/17 05:27 (UTC+7)\n현재 판단: 그린 · 정상 — 이번 주 실행표(잠금·감시·공지·3단 밴드)대로 진행합니다.\n단계: 2단계 · 공개 바이백 1차 (12/16~12/18)\n\n1) [P0] OPS-201 · 매일 21:00 바이백 결과 공지(매입량·평균가·소각 tx 링크)\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram · X | 기한: 2026-12-16~18 21:00\n   완료 기준(DoD): 3일 연속 · 숫자 오류 0 · 3개 국어\n2) [P1] OPS-202 · 4개 정보 사이트 신청 접수\n   담당: 마케팅팀 | 도구/컨트랙트: DexScreener · DEXTools · CoinGecko · CMC | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 접수 확인 메일 4건\n3) [P1] OPS-203 · 바이백 $10,000 회계 처리 + '도장 소각분 선집행' 근거 문서화\n   담당: 재무팀 | 도구/컨트랙트: Finance ledger | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 재무 원장·온체인 일치\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
+  "vi": "[Trưởng nhóm MM STAMPY → Team Vận hành (cộng đồng · marketing · tài chính)] 12/17 05:27 (UTC+7)\nĐánh giá hiện tại: XANH · Bình thường — Chạy đúng lịch tuần này (khóa · giám sát · thông báo · 3 band).\nGiai đoạn: Giai đoạn 2 · Buyback công khai đợt 1 (16–18/12)\n\n1) [P0] OPS-201 · Mỗi ngày 21:00 công bố kết quả buyback (số lượng · giá TB · link tx đốt)\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram · X | Hạn: 2026-12-16~18 21:00\n   Tiêu chí hoàn thành (DoD): 3 ngày liên tiếp · 0 lỗi số liệu · 3 ngôn ngữ\n2) [P1] OPS-202 · Nộp hồ sơ lên 4 trang thông tin\n   Phụ trách: Team marketing | Công cụ/Hợp đồng: DexScreener · DEXTools · CoinGecko · CMC | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): 4 email xác nhận đã nhận hồ sơ\n3) [P1] OPS-203 · Hạch toán buyback $10,000 + lập hồ sơ cơ sở 'đốt trước phần doanh thu tem'\n   Phụ trách: Team tài chính | Công cụ/Hợp đồng: Finance ledger | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): Sổ tài chính khớp on-chain\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
+  "en": "[STAMPY MM lead → Ops team (community · marketing · finance)] 12/17 05:27 (UTC+7)\nCurrent status: GREEN · Normal — Execute this week's plan (lock · watch · announce · 3-band).\nPhase: Phase 2 · Public buyback #1 (Dec 16–18)\n\n1) [P0] OPS-201 · Daily 21:00 buyback report (qty · avg price · burn tx links)\n   Owner: Community team | Tool/contract: Telegram · X | Due: 2026-12-16~18 21:00\n   Definition of done: 3 days in a row · 0 number errors · 3 languages\n2) [P1] OPS-202 · Submit applications to 4 info sites\n   Owner: Marketing team | Tool/contract: DexScreener · DEXTools · CoinGecko · CMC | Due: 2026-12-18 18:00\n   Definition of done: 4 confirmation emails\n3) [P1] OPS-203 · Book the $10,000 buyback + document it as 'stamp-burn pre-execution'\n   Owner: Finance team | Tool/contract: Finance ledger | Due: 2026-12-18 18:00\n   Definition of done: Ledger reconciles with on-chain\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
  },
  "history": [
   {
@@ -1139,6 +1139,15 @@
    "bnb24": -1.6,
    "level": "green",
    "sell10k_pct": -14.45
+  },
+  {
+   "t": "2026-12-17 05:27",
+   "price": 0.00300939,
+   "pool_usdt": 122755.85,
+   "vol24": 199.47,
+   "bnb24": -2.08,
+   "level": "green",
+   "sell10k_pct": -14.47
   }
  ],
  "live_metrics": {
@@ -1149,27 +1158,27 @@
    "m15": 0.0,
    "m30": 0.0,
    "h1": 0.0,
-   "h6": -0.251,
-   "h24": -0.143
+   "h6": 0.0,
+   "h24": -0.187
   },
-  "vol_h24": 80.6723317476,
-  "buys_h24": 7,
-  "sells_h24": 1,
-  "buyers_h24": 7,
-  "sellers_h24": 1,
+  "vol_h24": 199.4050258952,
+  "buys_h24": 5,
+  "sells_h24": 2,
+  "buyers_h24": 5,
+  "sellers_h24": 2,
   "flow": {
-   "trades": 8,
-   "buy_usd": 53.83,
-   "sell_usd": 26.84,
-   "net_usd": 26.98,
-   "largest_sell_usd": 26.84,
-   "largest_sell_from": "0x2fdebd3a1a1e40301cbb444acdf39c6902c83449",
+   "trades": 7,
+   "buy_usd": 52.62,
+   "sell_usd": 146.79,
+   "net_usd": -94.17,
+   "largest_sell_usd": 119.94,
+   "largest_sell_from": "0x83c996910a80cc5788c04e928203d04eebe1c9c4",
    "split_buy_pattern_1h": 0,
    "split_buy_pattern": false
   },
-  "volatility_daily_pct": 21.65,
-  "holders": 3038,
-  "top10_pct": 99.9547,
+  "volatility_daily_pct": 21.53,
+  "holders": 3039,
+  "top10_pct": 99.9551,
   "lp_nft": {
    "id": 7817341,
    "owner": "0x23759ffce353fd4014924b562e02ed9dd0c50aea",
@@ -1178,10 +1187,10 @@
   "regime": "flat",
   "buyback_allowed": false,
   "triggers": {
-   "spike": 0.0036183,
-   "up": 0.003166,
-   "down": 0.0028645,
-   "dump": 0.002563
+   "spike": 0.0036113,
+   "up": 0.0031599,
+   "down": 0.0028589,
+   "dump": 0.002558
   }
  },
  "disclaimer": {
