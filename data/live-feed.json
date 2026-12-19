@@ -5,9 +5,9 @@
   "vi",
   "en"
  ],
- "updated_at": "2026-12-19 12:32:44",
+ "updated_at": "2026-12-19 18:18:59",
  "timezone": "Asia/Saigon (UTC+7)",
- "updated_at_iso": "2026-12-19T12:32:44+07:00",
+ "updated_at_iso": "2026-12-19T18:18:59+07:00",
  "next_update_hint_min": 30,
  "pair": "0x288Dc52188e9aFe9A6842D98d1646F3d262ca323",
  "token": "0x9e2A6BC92Da5a3b073C753C31a18e4fbAC09a471",
@@ -28,42 +28,42 @@
   "pool_stampy": 41001944.39129891,
   "liquidity_L": 2236089.022025465,
   "tick": 58174,
-  "block": 140201666,
+  "block": 140247808,
   "dex": {
    "price": 0.002976,
    "chg_m5": null,
    "chg_h1": null,
-   "chg_h6": -0.1,
-   "chg_h24": -0.16,
+   "chg_h6": null,
+   "chg_h24": -0.1,
    "vol_h1": null,
-   "vol_h6": 63.71,
-   "vol_h24": 245.13,
+   "vol_h6": null,
+   "vol_h24": 64.12,
    "buys_h6": 0,
-   "sells_h6": 4,
+   "sells_h6": 0,
    "buys_h24": 1,
-   "sells_h24": 6,
+   "sells_h24": 4,
    "liq_usd": 244090.34,
    "fdv": 29761618
   },
   "market": {
    "BNB": {
-    "price": 453.3,
-    "chg24": 4.761,
-    "vol24_usd": 55530561.57648
+    "price": 455.6,
+    "chg24": 4.953,
+    "vol24_usd": 55618361.99141
    },
    "BTC": {
-    "price": 47028.34,
-    "chg24": 5.121,
-    "vol24_usd": 1295849519.8759456
+    "price": 47195.53,
+    "chg24": 5.721,
+    "vol24_usd": 1247950991.6855059
    },
    "CAKE": {
-    "price": 1.452,
-    "chg24": 4.31,
-    "vol24_usd": 1061060.71898
+    "price": 1.461,
+    "chg24": 4.806,
+    "vol24_usd": 1032962.16204
    }
   },
   "holders": {
-   "holders": 3049,
+   "holders": 3054,
    "lp_locked": false,
    "buy_tax": "0",
    "sell_tax": "0"
@@ -199,15 +199,15 @@
  },
  "reasons": [
   {
-   "ko": "24시간 매도 6건 vs 매수 1건",
-   "vi": "24h: 6 lệnh bán vs 1 lệnh mua",
-   "en": "24h sells 6 vs buys 1"
+   "ko": "24시간 매도 4건 vs 매수 1건",
+   "vi": "24h: 4 lệnh bán vs 1 lệnh mua",
+   "en": "24h sells 4 vs buys 1"
   }
  ],
  "delta_30m": {
-  "price_pct": -0.10438539374041378,
-  "pool_usdt": -63.718752065557055,
-  "pool_usdt_pct": -0.05217475231794235,
+  "price_pct": 0.0,
+  "pool_usdt": 0.0,
+  "pool_usdt_pct": 0.0,
   "whale_sell_usd": 0,
   "whale_max_tokens": 0.0
  },
@@ -317,15 +317,15 @@
   "depth_plus2_usd": 1217.453353182198,
   "depth_minus2_usd": 1242.1744701196876,
   "depth_2pct_total_usd": 2459.6278233018857,
-  "fee_24h_usd": 0.612825,
-  "fee_24h_lp_usd": 0.416721,
-  "fee_apr_pct": 0.09163866277175758,
-  "fee_apr_lp_pct": 0.062314290684795166,
+  "fee_24h_usd": 0.16030000000000003,
+  "fee_24h_lp_usd": 0.10900400000000003,
+  "fee_apr_pct": 0.02397042816842124,
+  "fee_apr_lp_pct": 0.016299891154526444,
   "inventory_usdt_pct": 50.0,
   "inventory_stampy_pct": 50.0,
-  "turnover_pct": 0.10042593180466586,
+  "turnover_pct": 0.02626896237635204,
   "tvl_usd": 244090.3416029953,
-  "volume_24h_usd": 245.13,
+  "volume_24h_usd": 64.12,
   "method": "full-range x*y=k model from on-chain pool balances, fee 0.25% applied before price move"
  },
  "band_stages": [
@@ -471,13 +471,13 @@
     "vi": "BNB (đồng nền của BSC)",
     "en": "BNB (BSC base asset)"
    },
-   "price": 453.3,
-   "chg24": 4.761,
+   "price": 455.6,
+   "chg24": 4.953,
    "impact": "high",
    "summary": {
-    "ko": "BNB 24시간 +4.8% — BSC로 신규 자금이 유입되는 구간입니다.",
-    "vi": "BNB 24h +4.8% — dòng tiền mới đang chảy vào BSC.",
-    "en": "BNB 24h +4.8% — fresh capital is flowing into BSC."
+    "ko": "BNB 24시간 +5.0% — BSC로 신규 자금이 유입되는 구간입니다.",
+    "vi": "BNB 24h +5.0% — dòng tiền mới đang chảy vào BSC.",
+    "en": "BNB 24h +5.0% — fresh capital is flowing into BSC."
    },
    "action": {
     "ko": "잠금 링크·DexScreener 프로필 등 '신뢰 간판'을 이 시간대에 집중 노출합니다. 추격 매수는 금지.",
@@ -492,13 +492,13 @@
     "vi": "BTC (tâm lý toàn thị trường)",
     "en": "BTC (overall market mood)"
    },
-   "price": 47028.34,
-   "chg24": 5.121,
+   "price": 47195.53,
+   "chg24": 5.721,
    "impact": "medium",
    "summary": {
-    "ko": "BTC 24시간 +5.1% — 리스크온, 신규 유입이 쉬운 날입니다.",
-    "vi": "BTC 24h +5.1% — risk-on, dễ thu hút người dùng mới.",
-    "en": "BTC 24h +5.1% — risk-on; easier to attract new users."
+    "ko": "BTC 24시간 +5.7% — 리스크온, 신규 유입이 쉬운 날입니다.",
+    "vi": "BTC 24h +5.7% — risk-on, dễ thu hút người dùng mới.",
+    "en": "BTC 24h +5.7% — risk-on; easier to attract new users."
    },
    "action": {
     "ko": "커뮤니티 미션·공지 노출을 늘립니다. Band 3(상승 사다리) 매도 물량 소진 속도를 1시간 단위로 확인.",
@@ -513,13 +513,13 @@
     "vi": "CAKE (độ sôi động của PancakeSwap)",
     "en": "CAKE (PancakeSwap activity)"
    },
-   "price": 1.452,
-   "chg24": 4.31,
+   "price": 1.461,
+   "chg24": 4.806,
    "impact": "medium",
    "summary": {
-    "ko": "CAKE 24시간 +4.3% — 팬케익스왑에 사람이 몰립니다.",
-    "vi": "CAKE 24h +4.3% — PancakeSwap đang đông người dùng.",
-    "en": "CAKE 24h +4.3% — PancakeSwap is busy."
+    "ko": "CAKE 24시간 +4.8% — 팬케익스왑에 사람이 몰립니다.",
+    "vi": "CAKE 24h +4.8% — PancakeSwap đang đông người dùng.",
+    "en": "CAKE 24h +4.8% — PancakeSwap is busy."
    },
    "action": {
     "ko": "DexScreener·DEXTools 노출 효과가 커지는 시점입니다. 1월 트렌딩 주간 일정 점검.",
@@ -1058,14 +1058,14 @@
   }
  ],
  "dev_copy_text": {
-  "ko": "[STAMPY MM팀장 → 개발팀 (컨트랙트·지갑·백엔드)] 12/19 12:32 (UTC+7)\n현재 판단: 옐로 · 주의 — 큰 주문·광고 집행은 멈추고 감시 빈도를 2배로. 일정은 유지.\n단계: 2단계 · 공개 바이백 1차 (12/16~12/18)\n\n1) [P0] DEV-000 · [긴급] 경보 원인(지갑·금액·tx 해시)을 MM팀장에게 보고. 대응 거래는 MEV 차단 통로로만.\n   담당: 백엔드·봇팀 | 도구/컨트랙트: Watcher logs · BscScan | 기한: +30 min\n   완료 기준(DoD): 15분 안 보고서 1건 · tx 링크 포함\n2) [P0] DEV-201 · 팀 15억·시드 10억·전략 5억 STAMPY를 베스팅 계약으로 이전 (팀 1년 절벽+36개월, 시드·전략 1년 잠금+10개월)\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: UNCX Token Vesting · Safe 3/5 | 기한: 2026-12-16 10:00\n   완료 기준(DoD): 30억 개 잠금 확인 링크 3개 공개 · 지갑 잔고 0 확인\n3) [P0] DEV-202 · TWAP 바이백 봇: $10,000 / 72시간 = 72조각(평균 $139 ±20%), 30~90분 무작위, minOut=QuoterV2×0.99, deadline 120초\n   담당: 백엔드·봇팀 | 도구/컨트랙트: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | 기한: 2026-12-16 10:00\n   완료 기준(DoD): 72조각 전부 MEV 보호 체결 · 평균 미끄러짐 < 50bps · 24h +10% 상승 시 자동 일시정지 동작 확인\n4) [P0] DEV-203 · 매입분 즉시 dEaD 주소 소각 + 소각 원장(JSON/CSV: 시각·tx·수량·평균가) 자동 생성\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: 0x000000000000000000000000000000000000dEaD | 기한: 2026-12-18 21:00\n   완료 기준(DoD): 원장 합계 = 온체인 dEaD 증가량 (오차 0)\n5) [P1] DEV-204 · 봇 지갑에는 하루치($3,400)만 충전, 개인키는 HSM/사람 보관, 감시봇은 키 없이 운영\n   담당: 백엔드·봇팀 | 도구/컨트랙트: Hot wallet policy | 기한: 2026-12-16 18:00\n   완료 기준(DoD): 잔고 상한 알림 설정 · 키 접근 로그\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
-  "vi": "[Trưởng nhóm MM STAMPY → Team Dev (hợp đồng · ví · backend)] 12/19 12:32 (UTC+7)\nĐánh giá hiện tại: VÀNG · Chú ý — Tạm dừng lệnh lớn & quảng cáo, tăng gấp đôi tần suất giám sát. Giữ nguyên lịch.\nGiai đoạn: Giai đoạn 2 · Buyback công khai đợt 1 (16–18/12)\n\n1) [P0] DEV-000 · [KHẨN] Báo cáo nguyên nhân cảnh báo (ví · số tiền · tx hash) cho Trưởng MM. Mọi giao dịch phản ứng chỉ qua kênh chống MEV.\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: Watcher logs · BscScan | Hạn: +30 min\n   Tiêu chí hoàn thành (DoD): 1 báo cáo trong 15 phút · có link tx\n2) [P0] DEV-201 · Chuyển 1.5 tỷ (team) · 1 tỷ (seed) · 0.5 tỷ (chiến lược) STAMPY vào hợp đồng vesting (team: cliff 1 năm + 36 tháng; seed/chiến lược: khóa 1 năm + 10 tháng)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: UNCX Token Vesting · Safe 3/5 | Hạn: 2026-12-16 10:00\n   Tiêu chí hoàn thành (DoD): Công khai 3 link xác nhận khóa 3 tỷ token · số dư ví gốc = 0\n3) [P0] DEV-202 · Bot buyback TWAP: $10,000 / 72 giờ = 72 lệnh (trung bình $139 ±20%), ngẫu nhiên 30–90 phút, minOut = QuoterV2 × 0.99, deadline 120 giây\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Hạn: 2026-12-16 10:00\n   Tiêu chí hoàn thành (DoD): 72 lệnh đều khớp qua kênh chống MEV · trượt giá TB < 50 bps · tự tạm dừng khi giá +10%/24h\n4) [P0] DEV-203 · Đốt ngay lượng mua về vào địa chỉ dEaD + tự tạo sổ đốt (JSON/CSV: thời gian · tx · số lượng · giá TB)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: 0x000000000000000000000000000000000000dEaD | Hạn: 2026-12-18 21:00\n   Tiêu chí hoàn thành (DoD): Tổng sổ đốt = lượng tăng on-chain tại dEaD (sai số 0)\n5) [P1] DEV-204 · Ví bot chỉ nạp đủ 1 ngày ($3,400), private key giữ bằng HSM/người, bot giám sát chạy không cần key\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: Hot wallet policy | Hạn: 2026-12-16 18:00\n   Tiêu chí hoàn thành (DoD): Đặt cảnh báo trần số dư · log truy cập key\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
-  "en": "[STAMPY MM lead → Dev team (contracts · wallet · backend)] 12/19 12:32 (UTC+7)\nCurrent status: YELLOW · Watch — Pause large orders & ad spend, double monitoring frequency. Schedule unchanged.\nPhase: Phase 2 · Public buyback #1 (Dec 16–18)\n\n1) [P0] DEV-000 · [URGENT] Report the alert cause (wallet · amount · tx hash) to the MM lead. Any response trade via MEV-protected RPC only.\n   Owner: Backend & bot team | Tool/contract: Watcher logs · BscScan | Due: +30 min\n   Definition of done: 1 report within 15 min · tx links included\n2) [P0] DEV-201 · Move team 1.5B · seed 1.0B · strategic 0.5B STAMPY into vesting (team: 1-yr cliff + 36 mo; seed/strategic: 1-yr lock + 10 mo)\n   Owner: Smart-contract team | Tool/contract: UNCX Token Vesting · Safe 3/5 | Due: 2026-12-16 10:00\n   Definition of done: 3 lock-proof links for 3B tokens published · source wallets at 0\n3) [P0] DEV-202 · TWAP buyback bot: $10,000 / 72h = 72 slices (avg $139 ±20%), random 30–90 min, minOut = QuoterV2 × 0.99, deadline 120 s\n   Owner: Backend & bot team | Tool/contract: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Due: 2026-12-16 10:00\n   Definition of done: All 72 slices filled via MEV protection · avg slippage < 50 bps · auto-pause on +10%/24h verified\n4) [P0] DEV-203 · Burn every fill to dEaD immediately + auto-generate a burn ledger (JSON/CSV: time · tx · qty · avg price)\n   Owner: Smart-contract team | Tool/contract: 0x000000000000000000000000000000000000dEaD | Due: 2026-12-18 21:00\n   Definition of done: Ledger total = on-chain dEaD balance increase (0 diff)\n5) [P1] DEV-204 · Bot hot wallet funded with 1 day only ($3,400); keys in HSM/human custody; watcher runs keyless\n   Owner: Backend & bot team | Tool/contract: Hot wallet policy | Due: 2026-12-16 18:00\n   Definition of done: Balance-cap alert set · key-access log on\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
+  "ko": "[STAMPY MM팀장 → 개발팀 (컨트랙트·지갑·백엔드)] 12/19 18:18 (UTC+7)\n현재 판단: 옐로 · 주의 — 큰 주문·광고 집행은 멈추고 감시 빈도를 2배로. 일정은 유지.\n단계: 2단계 · 공개 바이백 1차 (12/16~12/18)\n\n1) [P0] DEV-000 · [긴급] 경보 원인(지갑·금액·tx 해시)을 MM팀장에게 보고. 대응 거래는 MEV 차단 통로로만.\n   담당: 백엔드·봇팀 | 도구/컨트랙트: Watcher logs · BscScan | 기한: +30 min\n   완료 기준(DoD): 15분 안 보고서 1건 · tx 링크 포함\n2) [P0] DEV-201 · 팀 15억·시드 10억·전략 5억 STAMPY를 베스팅 계약으로 이전 (팀 1년 절벽+36개월, 시드·전략 1년 잠금+10개월)\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: UNCX Token Vesting · Safe 3/5 | 기한: 2026-12-16 10:00\n   완료 기준(DoD): 30억 개 잠금 확인 링크 3개 공개 · 지갑 잔고 0 확인\n3) [P0] DEV-202 · TWAP 바이백 봇: $10,000 / 72시간 = 72조각(평균 $139 ±20%), 30~90분 무작위, minOut=QuoterV2×0.99, deadline 120초\n   담당: 백엔드·봇팀 | 도구/컨트랙트: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | 기한: 2026-12-16 10:00\n   완료 기준(DoD): 72조각 전부 MEV 보호 체결 · 평균 미끄러짐 < 50bps · 24h +10% 상승 시 자동 일시정지 동작 확인\n4) [P0] DEV-203 · 매입분 즉시 dEaD 주소 소각 + 소각 원장(JSON/CSV: 시각·tx·수량·평균가) 자동 생성\n   담당: 스마트컨트랙트팀 | 도구/컨트랙트: 0x000000000000000000000000000000000000dEaD | 기한: 2026-12-18 21:00\n   완료 기준(DoD): 원장 합계 = 온체인 dEaD 증가량 (오차 0)\n5) [P1] DEV-204 · 봇 지갑에는 하루치($3,400)만 충전, 개인키는 HSM/사람 보관, 감시봇은 키 없이 운영\n   담당: 백엔드·봇팀 | 도구/컨트랙트: Hot wallet policy | 기한: 2026-12-16 18:00\n   완료 기준(DoD): 잔고 상한 알림 설정 · 키 접근 로그\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
+  "vi": "[Trưởng nhóm MM STAMPY → Team Dev (hợp đồng · ví · backend)] 12/19 18:18 (UTC+7)\nĐánh giá hiện tại: VÀNG · Chú ý — Tạm dừng lệnh lớn & quảng cáo, tăng gấp đôi tần suất giám sát. Giữ nguyên lịch.\nGiai đoạn: Giai đoạn 2 · Buyback công khai đợt 1 (16–18/12)\n\n1) [P0] DEV-000 · [KHẨN] Báo cáo nguyên nhân cảnh báo (ví · số tiền · tx hash) cho Trưởng MM. Mọi giao dịch phản ứng chỉ qua kênh chống MEV.\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: Watcher logs · BscScan | Hạn: +30 min\n   Tiêu chí hoàn thành (DoD): 1 báo cáo trong 15 phút · có link tx\n2) [P0] DEV-201 · Chuyển 1.5 tỷ (team) · 1 tỷ (seed) · 0.5 tỷ (chiến lược) STAMPY vào hợp đồng vesting (team: cliff 1 năm + 36 tháng; seed/chiến lược: khóa 1 năm + 10 tháng)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: UNCX Token Vesting · Safe 3/5 | Hạn: 2026-12-16 10:00\n   Tiêu chí hoàn thành (DoD): Công khai 3 link xác nhận khóa 3 tỷ token · số dư ví gốc = 0\n3) [P0] DEV-202 · Bot buyback TWAP: $10,000 / 72 giờ = 72 lệnh (trung bình $139 ±20%), ngẫu nhiên 30–90 phút, minOut = QuoterV2 × 0.99, deadline 120 giây\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Hạn: 2026-12-16 10:00\n   Tiêu chí hoàn thành (DoD): 72 lệnh đều khớp qua kênh chống MEV · trượt giá TB < 50 bps · tự tạm dừng khi giá +10%/24h\n4) [P0] DEV-203 · Đốt ngay lượng mua về vào địa chỉ dEaD + tự tạo sổ đốt (JSON/CSV: thời gian · tx · số lượng · giá TB)\n   Phụ trách: Team Smart Contract | Công cụ/Hợp đồng: 0x000000000000000000000000000000000000dEaD | Hạn: 2026-12-18 21:00\n   Tiêu chí hoàn thành (DoD): Tổng sổ đốt = lượng tăng on-chain tại dEaD (sai số 0)\n5) [P1] DEV-204 · Ví bot chỉ nạp đủ 1 ngày ($3,400), private key giữ bằng HSM/người, bot giám sát chạy không cần key\n   Phụ trách: Team Backend & Bot | Công cụ/Hợp đồng: Hot wallet policy | Hạn: 2026-12-16 18:00\n   Tiêu chí hoàn thành (DoD): Đặt cảnh báo trần số dư · log truy cập key\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
+  "en": "[STAMPY MM lead → Dev team (contracts · wallet · backend)] 12/19 18:18 (UTC+7)\nCurrent status: YELLOW · Watch — Pause large orders & ad spend, double monitoring frequency. Schedule unchanged.\nPhase: Phase 2 · Public buyback #1 (Dec 16–18)\n\n1) [P0] DEV-000 · [URGENT] Report the alert cause (wallet · amount · tx hash) to the MM lead. Any response trade via MEV-protected RPC only.\n   Owner: Backend & bot team | Tool/contract: Watcher logs · BscScan | Due: +30 min\n   Definition of done: 1 report within 15 min · tx links included\n2) [P0] DEV-201 · Move team 1.5B · seed 1.0B · strategic 0.5B STAMPY into vesting (team: 1-yr cliff + 36 mo; seed/strategic: 1-yr lock + 10 mo)\n   Owner: Smart-contract team | Tool/contract: UNCX Token Vesting · Safe 3/5 | Due: 2026-12-16 10:00\n   Definition of done: 3 lock-proof links for 3B tokens published · source wallets at 0\n3) [P0] DEV-202 · TWAP buyback bot: $10,000 / 72h = 72 slices (avg $139 ±20%), random 30–90 min, minOut = QuoterV2 × 0.99, deadline 120 s\n   Owner: Backend & bot team | Tool/contract: SmartRouter 0x13f4EA83D0bd40E75C8222255bc855a974568Dd4 · QuoterV2 · MEV RPC: bscrpc.pancakeswap.finance / rpc.48.club | Due: 2026-12-16 10:00\n   Definition of done: All 72 slices filled via MEV protection · avg slippage < 50 bps · auto-pause on +10%/24h verified\n4) [P0] DEV-203 · Burn every fill to dEaD immediately + auto-generate a burn ledger (JSON/CSV: time · tx · qty · avg price)\n   Owner: Smart-contract team | Tool/contract: 0x000000000000000000000000000000000000dEaD | Due: 2026-12-18 21:00\n   Definition of done: Ledger total = on-chain dEaD balance increase (0 diff)\n5) [P1] DEV-204 · Bot hot wallet funded with 1 day only ($3,400); keys in HSM/human custody; watcher runs keyless\n   Owner: Backend & bot team | Tool/contract: Hot wallet policy | Due: 2026-12-16 18:00\n   Definition of done: Balance-cap alert set · key-access log on\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
  },
  "ops_copy_text": {
-  "ko": "[STAMPY MM팀장 → 운영팀 (커뮤니티·마케팅·재무)] 12/19 12:32 (UTC+7)\n현재 판단: 옐로 · 주의 — 큰 주문·광고 집행은 멈추고 감시 빈도를 2배로. 일정은 유지.\n단계: 2단계 · 공개 바이백 1차 (12/16~12/18)\n\n1) [P0] OPS-000 · [긴급] 사실 확인 전 침묵, 확인 후 30분 안에 사실만 공지. 가격 약속·'지금 사세요' 금지.\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram · X | 기한: +30 min\n   완료 기준(DoD): 공지 1건(3개 국어) · 법무 확인\n2) [P0] OPS-201 · 매일 21:00 바이백 결과 공지(매입량·평균가·소각 tx 링크)\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram · X | 기한: 2026-12-16~18 21:00\n   완료 기준(DoD): 3일 연속 · 숫자 오류 0 · 3개 국어\n3) [P1] OPS-202 · 4개 정보 사이트 신청 접수\n   담당: 마케팅팀 | 도구/컨트랙트: DexScreener · DEXTools · CoinGecko · CMC | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 접수 확인 메일 4건\n4) [P1] OPS-203 · 바이백 $10,000 회계 처리 + '도장 소각분 선집행' 근거 문서화\n   담당: 재무팀 | 도구/컨트랙트: Finance ledger | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 재무 원장·온체인 일치\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
-  "vi": "[Trưởng nhóm MM STAMPY → Team Vận hành (cộng đồng · marketing · tài chính)] 12/19 12:32 (UTC+7)\nĐánh giá hiện tại: VÀNG · Chú ý — Tạm dừng lệnh lớn & quảng cáo, tăng gấp đôi tần suất giám sát. Giữ nguyên lịch.\nGiai đoạn: Giai đoạn 2 · Buyback công khai đợt 1 (16–18/12)\n\n1) [P0] OPS-000 · [KHẨN] Im lặng trước khi xác minh; sau khi xác minh, công bố sự thật trong 30 phút. Cấm hứa giá / 'mua ngay'.\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram · X | Hạn: +30 min\n   Tiêu chí hoàn thành (DoD): 1 thông báo (3 ngôn ngữ) · pháp chế duyệt\n2) [P0] OPS-201 · Mỗi ngày 21:00 công bố kết quả buyback (số lượng · giá TB · link tx đốt)\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram · X | Hạn: 2026-12-16~18 21:00\n   Tiêu chí hoàn thành (DoD): 3 ngày liên tiếp · 0 lỗi số liệu · 3 ngôn ngữ\n3) [P1] OPS-202 · Nộp hồ sơ lên 4 trang thông tin\n   Phụ trách: Team marketing | Công cụ/Hợp đồng: DexScreener · DEXTools · CoinGecko · CMC | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): 4 email xác nhận đã nhận hồ sơ\n4) [P1] OPS-203 · Hạch toán buyback $10,000 + lập hồ sơ cơ sở 'đốt trước phần doanh thu tem'\n   Phụ trách: Team tài chính | Công cụ/Hợp đồng: Finance ledger | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): Sổ tài chính khớp on-chain\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
-  "en": "[STAMPY MM lead → Ops team (community · marketing · finance)] 12/19 12:32 (UTC+7)\nCurrent status: YELLOW · Watch — Pause large orders & ad spend, double monitoring frequency. Schedule unchanged.\nPhase: Phase 2 · Public buyback #1 (Dec 16–18)\n\n1) [P0] OPS-000 · [URGENT] Stay silent until verified; then post facts only within 30 min. No price promises / 'buy now'.\n   Owner: Community team | Tool/contract: Telegram · X | Due: +30 min\n   Definition of done: 1 notice (3 languages) · legal check\n2) [P0] OPS-201 · Daily 21:00 buyback report (qty · avg price · burn tx links)\n   Owner: Community team | Tool/contract: Telegram · X | Due: 2026-12-16~18 21:00\n   Definition of done: 3 days in a row · 0 number errors · 3 languages\n3) [P1] OPS-202 · Submit applications to 4 info sites\n   Owner: Marketing team | Tool/contract: DexScreener · DEXTools · CoinGecko · CMC | Due: 2026-12-18 18:00\n   Definition of done: 4 confirmation emails\n4) [P1] OPS-203 · Book the $10,000 buyback + document it as 'stamp-burn pre-execution'\n   Owner: Finance team | Tool/contract: Finance ledger | Due: 2026-12-18 18:00\n   Definition of done: Ledger reconciles with on-chain\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
+  "ko": "[STAMPY MM팀장 → 운영팀 (커뮤니티·마케팅·재무)] 12/19 18:18 (UTC+7)\n현재 판단: 옐로 · 주의 — 큰 주문·광고 집행은 멈추고 감시 빈도를 2배로. 일정은 유지.\n단계: 2단계 · 공개 바이백 1차 (12/16~12/18)\n\n1) [P0] OPS-000 · [긴급] 사실 확인 전 침묵, 확인 후 30분 안에 사실만 공지. 가격 약속·'지금 사세요' 금지.\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram · X | 기한: +30 min\n   완료 기준(DoD): 공지 1건(3개 국어) · 법무 확인\n2) [P0] OPS-201 · 매일 21:00 바이백 결과 공지(매입량·평균가·소각 tx 링크)\n   담당: 커뮤니티팀 | 도구/컨트랙트: Telegram · X | 기한: 2026-12-16~18 21:00\n   완료 기준(DoD): 3일 연속 · 숫자 오류 0 · 3개 국어\n3) [P1] OPS-202 · 4개 정보 사이트 신청 접수\n   담당: 마케팅팀 | 도구/컨트랙트: DexScreener · DEXTools · CoinGecko · CMC | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 접수 확인 메일 4건\n4) [P1] OPS-203 · 바이백 $10,000 회계 처리 + '도장 소각분 선집행' 근거 문서화\n   담당: 재무팀 | 도구/컨트랙트: Finance ledger | 기한: 2026-12-18 18:00\n   완료 기준(DoD): 재무 원장·온체인 일치\n\n원칙: 자전거래 0 · 잠금 먼저 · 사실만 공지 · 큰 주문은 잘게 + MEV 차단 통로 · 모든 시간은 UTC+7",
+  "vi": "[Trưởng nhóm MM STAMPY → Team Vận hành (cộng đồng · marketing · tài chính)] 12/19 18:18 (UTC+7)\nĐánh giá hiện tại: VÀNG · Chú ý — Tạm dừng lệnh lớn & quảng cáo, tăng gấp đôi tần suất giám sát. Giữ nguyên lịch.\nGiai đoạn: Giai đoạn 2 · Buyback công khai đợt 1 (16–18/12)\n\n1) [P0] OPS-000 · [KHẨN] Im lặng trước khi xác minh; sau khi xác minh, công bố sự thật trong 30 phút. Cấm hứa giá / 'mua ngay'.\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram · X | Hạn: +30 min\n   Tiêu chí hoàn thành (DoD): 1 thông báo (3 ngôn ngữ) · pháp chế duyệt\n2) [P0] OPS-201 · Mỗi ngày 21:00 công bố kết quả buyback (số lượng · giá TB · link tx đốt)\n   Phụ trách: Team cộng đồng | Công cụ/Hợp đồng: Telegram · X | Hạn: 2026-12-16~18 21:00\n   Tiêu chí hoàn thành (DoD): 3 ngày liên tiếp · 0 lỗi số liệu · 3 ngôn ngữ\n3) [P1] OPS-202 · Nộp hồ sơ lên 4 trang thông tin\n   Phụ trách: Team marketing | Công cụ/Hợp đồng: DexScreener · DEXTools · CoinGecko · CMC | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): 4 email xác nhận đã nhận hồ sơ\n4) [P1] OPS-203 · Hạch toán buyback $10,000 + lập hồ sơ cơ sở 'đốt trước phần doanh thu tem'\n   Phụ trách: Team tài chính | Công cụ/Hợp đồng: Finance ledger | Hạn: 2026-12-18 18:00\n   Tiêu chí hoàn thành (DoD): Sổ tài chính khớp on-chain\n\nNguyên tắc: 0 wash trading · khóa trước · chỉ công bố sự thật · lệnh lớn chia nhỏ + kênh chống MEV · mọi giờ theo UTC+7",
+  "en": "[STAMPY MM lead → Ops team (community · marketing · finance)] 12/19 18:18 (UTC+7)\nCurrent status: YELLOW · Watch — Pause large orders & ad spend, double monitoring frequency. Schedule unchanged.\nPhase: Phase 2 · Public buyback #1 (Dec 16–18)\n\n1) [P0] OPS-000 · [URGENT] Stay silent until verified; then post facts only within 30 min. No price promises / 'buy now'.\n   Owner: Community team | Tool/contract: Telegram · X | Due: +30 min\n   Definition of done: 1 notice (3 languages) · legal check\n2) [P0] OPS-201 · Daily 21:00 buyback report (qty · avg price · burn tx links)\n   Owner: Community team | Tool/contract: Telegram · X | Due: 2026-12-16~18 21:00\n   Definition of done: 3 days in a row · 0 number errors · 3 languages\n3) [P1] OPS-202 · Submit applications to 4 info sites\n   Owner: Marketing team | Tool/contract: DexScreener · DEXTools · CoinGecko · CMC | Due: 2026-12-18 18:00\n   Definition of done: 4 confirmation emails\n4) [P1] OPS-203 · Book the $10,000 buyback + document it as 'stamp-burn pre-execution'\n   Owner: Finance team | Tool/contract: Finance ledger | Due: 2026-12-18 18:00\n   Definition of done: Ledger reconciles with on-chain\n\nRules: zero wash trading · lock first · facts only · split large orders + MEV-protected RPC · all times UTC+7"
  },
  "history": [
   {
@@ -1291,6 +1291,15 @@
    "bnb24": 4.76,
    "level": "yellow",
    "sell10k_pct": -14.54
+  },
+  {
+   "t": "2026-12-19 18:18",
+   "price": 0.00297616,
+   "pool_usdt": 122061.92,
+   "vol24": 64.12,
+   "bnb24": 4.95,
+   "level": "yellow",
+   "sell10k_pct": -14.54
   }
  ],
  "live_metrics": {
@@ -1301,26 +1310,26 @@
    "m15": 0.0,
    "m30": 0.0,
    "h1": 0.0,
-   "h6": 0.67,
-   "h24": 0.296
+   "h6": 0.0,
+   "h24": 0.071
   },
-  "vol_h24": 244.644894451,
+  "vol_h24": 96.652676369,
   "buys_h24": 1,
-  "sells_h24": 6,
+  "sells_h24": 5,
   "buyers_h24": 1,
-  "sellers_h24": 4,
+  "sellers_h24": 3,
   "flow": {
-   "trades": 7,
+   "trades": 5,
    "buy_usd": 0.41,
-   "sell_usd": 244.24,
-   "net_usd": -243.83,
-   "largest_sell_usd": 147.99,
-   "largest_sell_from": "0x734e6ae8adb1f4eb44aa43a99c06a34dfe29cce9",
+   "sell_usd": 63.61,
+   "net_usd": -63.21,
+   "largest_sell_usd": 17.73,
+   "largest_sell_from": "0xe910248c8ea5e27c4bddb7c77b826a25d92a9569",
    "split_buy_pattern_1h": 0,
    "split_buy_pattern": false
   },
-  "volatility_daily_pct": 14.42,
-  "holders": 3049,
+  "volatility_daily_pct": 14.52,
+  "holders": 3051,
   "top10_pct": 99.9573,
   "lp_nft": {
    "id": 7817341,
